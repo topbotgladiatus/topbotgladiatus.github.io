@@ -64,7 +64,6 @@ a.flag-btn:hover, .flag-btn:hover { border-color: #3b82f6; transform: translateY
 .flag-btn.active { border-color: #3b82f6; background: #152338; cursor: default; }
 .flag-btn .flag { height: 44px; display: flex; align-items: center; justify-content: center; }
 .flag-btn .flag img { height: 40px; width: auto; border-radius: 4px; box-shadow: 0 2px 6px rgba(0,0,0,.4); }
-.flag-btn .flag .globe { font-size: 2.6em; line-height: 1; }
 .flag-btn .flag-price { color: #8899aa; font-size: 0.85em; font-weight: bold; }
 .flag-btn.active .flag-price { color: #60a5fa; }
 </style>
@@ -88,63 +87,23 @@ a.flag-btn:hover, .flag-btn:hover { border-color: #3b82f6; transform: translateY
 
 <section class="plans-page">
     <div class="section-header">
-        <h2>Planos de Licença</h2>
-        <p>Escolha o plano ideal para você — teste grátis por 7 dias</p>
+        <h2 id="hTitle"></h2>
+        <p id="hSub"></p>
     </div>
     <div class="country-selector">
-        <div class="cs-title">💳 Escolha a forma de pagamento</div>
-        <div class="cs-sub">Select payment method / Selecciona forma de pago</div>
-        <div class="country-flags">
-            <span class="flag-btn active">
-                <span class="flag"><img src="https://flagcdn.com/w80/br.png" alt="Brasil"></span>
-                <span class="flag-price">R$ — Mercado Pago</span>
-            </span>
-            <a class="flag-btn" href="planos-intl.html">
-                <span class="flag"><span class="globe">🌍</span></span>
-                <span class="flag-price">US$ — Stripe</span>
-            </a>
-        </div>
+        <div class="cs-title" id="csTitle"></div>
+        <div class="cs-sub" id="csSub"></div>
+        <div class="country-flags" id="countryFlags"></div>
     </div>
-    <div class="plans-page-grid">
-        <div class="plan-card">
-            <h3>1 Mês</h3>
-            <div class="plan-price">R$ 15</div>
-            <div class="plan-per">R$ 0,50/dia</div>
-            <button class="btn btn-primary" style="width:100%;margin-top:16px;" onclick="openCheckout('1month')">Comprar</button>
-        </div>
-        <div class="plan-card featured">
-            <div class="plan-badge">Mais popular</div>
-            <h3>3 Meses</h3>
-            <div class="plan-price">R$ 40</div>
-            <div class="plan-per">R$ 0,44/dia</div>
-            <button class="btn btn-primary" style="width:100%;margin-top:16px;" onclick="openCheckout('3months')">Comprar</button>
-        </div>
-        <div class="plan-card">
-            <h3>6 Meses</h3>
-            <div class="plan-price">R$ 75</div>
-            <div class="plan-per">R$ 0,42/dia</div>
-            <button class="btn btn-primary" style="width:100%;margin-top:16px;" onclick="openCheckout('6months')">Comprar</button>
-        </div>
-        <div class="plan-card">
-            <h3>1 Ano</h3>
-            <div class="plan-price">R$ 140</div>
-            <div class="plan-per">R$ 0,38/dia</div>
-            <button class="btn btn-primary" style="width:100%;margin-top:16px;" onclick="openCheckout('1year')">Comprar</button>
-        </div>
-    </div>
+    <div class="plans-page-grid" id="plansGrid"></div>
 
     <div class="multi-section">
-        <h2>Possui mais de uma conta?</h2>
-        <p class="multi-sub">Temos o plano perfeito para você com descontos exclusivos</p>
-        <button class="multi-cta" onclick="openMultiCheckout()">Monte Seu Plano</button>
-        <table class="multi-table">
-            <tr><th></th><th>1 Mês</th><th>3 Meses</th><th>6 Meses</th><th>1 Ano</th></tr>
-            <tr><td>1 conta</td><td>R$ 15</td><td>R$ 40</td><td>R$ 75</td><td>R$ 140</td></tr>
-            <tr><td>2 contas</td><td>R$ 25</td><td>R$ 70</td><td>R$ 130</td><td>R$ 240</td></tr>
-            <tr><td>3 contas</td><td>R$ 35</td><td>R$ 95</td><td>R$ 180</td><td>R$ 330</td></tr>
-        </table>
+        <h2 id="mTitle"></h2>
+        <p class="multi-sub" id="mSub"></p>
+        <button class="multi-cta" onclick="openMultiCheckout()" id="mCta"></button>
+        <table class="multi-table" id="multiTable"></table>
         <div class="multi-contact">
-            <p>Para contratar para 4 ou mais contas, entre em contato:</p>
+            <p id="mContact"></p>
             <a href="mailto:topbotgladiatus@gmail.com">topbotgladiatus@gmail.com</a>
         </div>
     </div>
@@ -154,41 +113,7 @@ a.flag-btn:hover, .flag-btn:hover { border-color: #3b82f6; transform: translateY
     <div class="modal" id="modalContent"></div>
 </div>
 <div class="modal-overlay" id="multiModalOverlay">
-    <div class="modal" id="multiModalContent">
-        <h2>Monte Seu Plano</h2>
-        <p class="plan-name">Escolha o plano e quantidade de contas</p>
-        <div class="multi-tabs">
-            <button class="multi-tab active" onclick="switchTab(1)">1 Conta</button>
-            <button class="multi-tab" onclick="switchTab(2)">2 Contas</button>
-            <button class="multi-tab" onclick="switchTab(3)">3 Contas</button>
-        </div>
-        <div class="multi-select-wrap">
-            <select id="multiPlanSelect" onchange="updateMultiPrice()">
-                <option value="1month_1">1 Mês - R$ 15</option>
-                <option value="3months_1">3 Meses - R$ 40</option>
-                <option value="6months_1">6 Meses - R$ 75</option>
-                <option value="1year_1">1 Ano - R$ 140</option>
-            </select>
-        </div>
-        <div class="price-display" id="multiPriceDisplay">
-            <div class="amount">R$ 15</div>
-            <div class="desc">1 Mês</div>
-        </div>
-        <div class="info-box">
-            <strong>Como obter seu Profile Code:</strong><br>
-            1. Abra o TBG no Gladiatus<br>
-            2. Vá na aba Sistema<br>
-            3. Copie seu Profile Code
-        </div>
-        <div class="profile-fields" id="profileFieldsContainer"></div>
-        <label>Email *</label>
-        <input type="email" id="multiEmail" placeholder="seu@email.com">
-        <div class="warning">ATENÇÃO: Insira o Profile Code CORRETO. Após o pagamento, a licença será vinculada ao perfil informado. Não é possível trocar após o pagamento.</div>
-        <div class="btn-row">
-            <button class="btn-modal btn-secondary" onclick="closeMultiModal()">Cancelar</button>
-            <button class="btn-modal btn-primary" onclick="submitMultiCheckout()">Pagar</button>
-        </div>
-    </div>
+    <div class="modal" id="multiModalContent"></div>
 </div>
 
 <footer class="footer">
@@ -211,45 +136,277 @@ a.flag-btn:hover, .flag-btn:hover { border-color: #3b82f6; transform: translateY
 
 <script>
 const API_HOST = 'https://tbg-m3q-server.onrender.com';
-const PLAN_LABELS = { '1month': '1 Mês', '3months': '3 Meses', '6months': '6 Meses', '1year': '1 Ano' };
-const PLAN_PRICES = { '1month': 'R$ 15', '3months': 'R$ 40', '6months': 'R$ 75', '1year': 'R$ 140' };
+
+// Idioma: ?lang= > localStorage > navigator.language (pt->pt, es->es, resto->en)
+const _q = new URLSearchParams(window.location.search);
+let LANG = _q.get('lang');
+if (!['pt', 'en', 'es'].includes(LANG)) {
+    const saved = localStorage.getItem('tbg_site_lang');
+    LANG = ['pt', 'en', 'es'].includes(saved) ? saved : null;
+}
+if (!LANG) {
+    const nav = (navigator.language || '').toLowerCase();
+    LANG = nav.startsWith('pt') ? 'pt' : (nav.startsWith('es') ? 'es' : 'en');
+}
+localStorage.setItem('tbg_site_lang', LANG);
+const IS_INTL = LANG !== 'pt';
+
+function t(k) { return (I18N[LANG] && I18N[LANG][k]) || I18N.pt[k] || k; }
+
+const I18N = {
+    pt: {
+        docTitle: 'TBG — Planos | Top Bot Gladiatus',
+        hTitle: 'Planos de Licença',
+        hSub: 'Escolha o plano ideal para você — teste grátis por 7 dias',
+        csTitle: '💳 Escolha idioma e forma de pagamento',
+        csSub: 'Brasil — R$ via Mercado Pago · Internacional — US$ via Stripe',
+        buy: 'Comprar', badge: 'Mais popular',
+        perDay: '{p}/dia',
+        mTitle: 'Possui mais de uma conta?',
+        mSub: 'Temos o plano perfeito para você com descontos exclusivos',
+        mCta: 'Monte Seu Plano',
+        mContact: 'Para contratar para 4 ou mais contas, entre em contato:',
+        plan1: '1 Mês', plan3: '3 Meses', plan6: '6 Meses', plan1y: '1 Ano',
+        acct1: '1 conta', acct2: '2 contas', acct3: '3 contas',
+        acctWord1: 'conta', acctWord2: 'contas', acctWord3: 'contas',
+        modalTitle: 'Comprar Licença',
+        helpTitle: 'Como obter seu Profile Code:',
+        help1: '1. Abra o TBG no Gladiatus',
+        help2: '2. Vá na aba <strong>Sistema</strong>',
+        help3: '3. Copie seu <strong>Profile Code</strong>',
+        profileLabel: 'Profile Code *',
+        emailLabel: 'Email *',
+        emailPh: 'seu@email.com',
+        pcPh: 'Ex: a1b2c3d4e5f6a7b8',
+        warning: 'ATENÇÃO: Insira o Profile Code CORRETO. Após o pagamento, a licença será vinculada ao perfil informado. Não é possível trocar após o pagamento.',
+        cancel: 'Cancelar', pay: 'Pagar', goPay: 'Ir para pagamento',
+        redirecting: 'Redirecionando...',
+        loading: 'Redirecionando para o pagamento seguro...<br><br>Aguarde alguns segundos.',
+        fillAll: 'Preencha todos os campos',
+        dupCodes: 'Existem Profile Codes duplicados. Verifique e remova as repetições.',
+        invalidPC: 'Profile Code inválido: ',
+        connErr: 'Erro de conexão. Tente novamente.',
+        errPrefix: 'Erro',
+        paymentCreated: 'Pagamento criado',
+        paymentIdText: 'Seu pagamento foi criado. ID: ',
+        checkEmailNote: 'Após a confirmação do pagamento, você receberá um email com sua chave.',
+        buildTitle: 'Monte Seu Plano',
+        buildSub: 'Escolha o plano e quantidade de contas',
+        profileCodesLabel: 'Profile Codes *',
+        accountLabel: 'Conta ',
+        statusSuccess: '✅ Pagamento aprovado! Sua licença será ativada em instantes. Volte à extensão e clique em "Ativar Licença Paga".',
+        statusPending: '⏳ Pagamento pendente. Quando for confirmado, sua licença será ativada automaticamente.',
+        statusCancel: '❌ Pagamento cancelado. Você pode tentar novamente quando quiser.'
+    },
+    en: {
+        docTitle: 'TBG — Plans | Top Bot Gladiatus',
+        hTitle: 'License Plans',
+        hSub: 'Choose the plan that fits you — 7 days free trial',
+        csTitle: '💳 Choose language & payment method',
+        csSub: 'Brazil — R$ via Mercado Pago · International — US$ via Stripe',
+        buy: 'Buy', badge: 'Most popular',
+        perDay: '{p}/day',
+        mTitle: 'More than one account?',
+        mSub: 'We have the perfect plan for you with exclusive discounts',
+        mCta: 'Build Your Plan',
+        mContact: 'To purchase for 4 or more accounts, contact us:',
+        plan1: '1 Month', plan3: '3 Months', plan6: '6 Months', plan1y: '1 Year',
+        acct1: '1 account', acct2: '2 accounts', acct3: '3 accounts',
+        acctWord1: 'account', acctWord2: 'accounts', acctWord3: 'accounts',
+        modalTitle: 'Buy License',
+        helpTitle: 'How to get your Profile Code:',
+        help1: '1. Open TBG in Gladiatus',
+        help2: '2. Go to the System tab',
+        help3: '3. Copy your Profile Code',
+        profileLabel: 'Profile Code *',
+        emailLabel: 'Email *',
+        emailPh: 'you@email.com',
+        pcPh: 'e.g. a1b2c3d4e5f6a7b8',
+        warning: 'WARNING: Enter the CORRECT Profile Code. After payment, the license will be linked to the profile provided. It cannot be changed after payment.',
+        cancel: 'Cancel', pay: 'Pay', goPay: 'Go to payment',
+        redirecting: 'Redirecting...',
+        loading: 'Redirecting to secure payment...<br><br>Please wait a few seconds.',
+        fillAll: 'Please fill in all fields',
+        dupCodes: 'Duplicate Profile Codes found. Please check and remove repetitions.',
+        invalidPC: 'Invalid Profile Code: ',
+        connErr: 'Connection error. Please try again.',
+        errPrefix: 'Error',
+        paymentCreated: 'Payment created',
+        paymentIdText: 'Your payment was created. ID: ',
+        checkEmailNote: 'After payment confirmation, you will receive an email with your key.',
+        buildTitle: 'Build Your Plan',
+        buildSub: 'Choose the plan and number of accounts',
+        profileCodesLabel: 'Profile Codes *',
+        accountLabel: 'Account ',
+        statusSuccess: '✅ Payment approved! Your license will be activated shortly. Go back to the extension and click "Activate Paid License".',
+        statusPending: '⏳ Payment pending. Once confirmed, your license will be activated automatically.',
+        statusCancel: '❌ Payment cancelled. You can try again anytime.'
+    },
+    es: {
+        docTitle: 'TBG — Planes | Top Bot Gladiatus',
+        hTitle: 'Planes de Licencia',
+        hSub: 'Elige el plan ideal para ti — prueba gratis por 7 días',
+        csTitle: '💳 Elige idioma y forma de pago',
+        csSub: 'Brasil — R$ via Mercado Pago · Internacional — US$ via Stripe',
+        buy: 'Comprar', badge: 'Más popular',
+        perDay: '{p}/día',
+        mTitle: '¿Más de una cuenta?',
+        mSub: 'Tenemos el plan perfecto para ti con descuentos exclusivos',
+        mCta: 'Arma Tu Plan',
+        mContact: 'Para contratar 4 o más cuentas, contáctanos:',
+        plan1: '1 Mes', plan3: '3 Meses', plan6: '6 Meses', plan1y: '1 Año',
+        acct1: '1 cuenta', acct2: '2 cuentas', acct3: '3 cuentas',
+        acctWord1: 'cuenta', acctWord2: 'cuentas', acctWord3: 'cuentas',
+        modalTitle: 'Comprar Licencia',
+        helpTitle: '¿Cómo obtener tu Profile Code?',
+        help1: '1. Abre TBG en Gladiatus',
+        help2: '2. Ve a la pestaña Sistema',
+        help3: '3. Copia tu Profile Code',
+        profileLabel: 'Código de perfil *',
+        emailLabel: 'Email *',
+        emailPh: 'tu@email.com',
+        pcPh: 'Ej: a1b2c3d4e5f6a7b8',
+        warning: 'ATENCIÓN: Ingresa el Profile Code CORRECTO. Después del pago, la licencia quedará vinculada al perfil informado. No se puede cambiar después del pago.',
+        cancel: 'Cancelar', pay: 'Pagar', goPay: 'Ir a pagar',
+        redirecting: 'Redirigiendo...',
+        loading: 'Redirigiendo al pago seguro...<br><br>Espera unos segundos.',
+        fillAll: 'Completa todos los campos',
+        dupCodes: 'Hay Profile Codes duplicados. Verifica y elimina las repeticiones.',
+        invalidPC: 'Profile Code inválido: ',
+        connErr: 'Error de conexión. Inténtalo de nuevo.',
+        errPrefix: 'Error',
+        paymentCreated: 'Pago creado',
+        paymentIdText: 'Tu pago fue creado. ID: ',
+        checkEmailNote: 'Después de confirmar el pago, recibirás un email con tu clave.',
+        buildTitle: 'Arma Tu Plan',
+        buildSub: 'Elige el plan y la cantidad de cuentas',
+        profileCodesLabel: 'Profile Codes *',
+        accountLabel: 'Cuenta ',
+        statusSuccess: '✅ ¡Pago aprobado! Tu licencia se activará en instantes. Vuelve a la extensión y haz clic en "Activar Licencia Paga".',
+        statusPending: '⏳ Pago pendiente. Cuando se confirme, tu licencia se activará automáticamente.',
+        statusCancel: '❌ Pago cancelado. Puedes intentarlo de nuevo cuando quieras.'
+    }
+};
+
+const PLAN_KEYS = ['1month', '3months', '6months', '1year'];
+const PLAN_LABEL_KEY = { '1month': 'plan1', '3months': 'plan3', '6months': 'plan6', '1year': 'plan1y' };
+const CUR = IS_INTL ? 'usd' : 'br';
+const PRICES = {
+    br: {
+        plans: { '1month': 'R$ 15', '3months': 'R$ 40', '6months': 'R$ 75', '1year': 'R$ 140' },
+        perDay: { '1month': 'R$ 0,50', '3months': 'R$ 0,44', '6months': 'R$ 0,42', '1year': 'R$ 0,38' },
+        multi: { '1month_1': 'R$ 15', '1month_2': 'R$ 25', '1month_3': 'R$ 35', '3months_1': 'R$ 40', '3months_2': 'R$ 70', '3months_3': 'R$ 95', '6months_1': 'R$ 75', '6months_2': 'R$ 130', '6months_3': 'R$ 180', '1year_1': 'R$ 140', '1year_2': 'R$ 240', '1year_3': 'R$ 330' }
+    },
+    usd: {
+        plans: { '1month': 'US$ 4', '3months': 'US$ 10', '6months': 'US$ 18', '1year': 'US$ 32' },
+        perDay: { '1month': 'US$ 0.13', '3months': 'US$ 0.11', '6months': 'US$ 0.10', '1year': 'US$ 0.09' },
+        multi: { '1month_1': 'US$ 4', '1month_2': 'US$ 7', '1month_3': 'US$ 9', '3months_1': 'US$ 10', '3months_2': 'US$ 17', '3months_3': 'US$ 22', '6months_1': 'US$ 18', '6months_2': 'US$ 30', '6months_3': 'US$ 40', '1year_1': 'US$ 32', '1year_2': 'US$ 55', '1year_3': 'US$ 75' }
+    }
+};
+const P = PRICES[CUR];
+
 let selectedPlan = '';
-
-const MULTI_PRICES = {
-    '1month_1': { label: '1 Mês', price: 'R$ 15', count: 1 },
-    '3months_1': { label: '3 Meses', price: 'R$ 40', count: 1 },
-    '6months_1': { label: '6 Meses', price: 'R$ 75', count: 1 },
-    '1year_1': { label: '1 Ano', price: 'R$ 140', count: 1 },
-    '1month_2': { label: '1 Mês - 2 contas', price: 'R$ 25', count: 2 },
-    '1month_3': { label: '1 Mês - 3 contas', price: 'R$ 35', count: 3 },
-    '3months_2': { label: '3 Meses - 2 contas', price: 'R$ 70', count: 2 },
-    '3months_3': { label: '3 Meses - 3 contas', price: 'R$ 95', count: 3 },
-    '6months_2': { label: '6 Meses - 2 contas', price: 'R$ 130', count: 2 },
-    '6months_3': { label: '6 Meses - 3 contas', price: 'R$ 180', count: 3 },
-    '1year_2': { label: '1 Ano - 2 contas', price: 'R$ 240', count: 2 },
-    '1year_3': { label: '1 Ano - 3 contas', price: 'R$ 330', count: 3 }
-};
-
-const TAB_PLANS = {
-    1: [{ value: '1month_1', label: '1 Mês - R$ 15' },{ value: '3months_1', label: '3 Meses - R$ 40' },{ value: '6months_1', label: '6 Meses - R$ 75' },{ value: '1year_1', label: '1 Ano - R$ 140' }],
-    2: [{ value: '1month_2', label: '1 Mês - R$ 25' },{ value: '3months_2', label: '3 Meses - R$ 70' },{ value: '6months_2', label: '6 Meses - R$ 130' },{ value: '1year_2', label: '1 Ano - R$ 240' }],
-    3: [{ value: '1month_3', label: '1 Mês - R$ 35' },{ value: '3months_3', label: '3 Meses - R$ 95' },{ value: '6months_3', label: '6 Meses - R$ 180' },{ value: '1year_3', label: '1 Ano - R$ 330' }]
-};
-
 let currentTab = 1;
+
+function planName(key) { return t(PLAN_LABEL_KEY[key]); }
+function multiLabel(planKey, count) {
+    const base = planName(planKey);
+    if (count === 1) return base;
+    return base + ' - ' + count + ' ' + t('acctWord' + count);
+}
+function multiOptionLabel(planKey, count) {
+    return planName(planKey) + ' - ' + P.multi[planKey + '_' + count];
+}
+
+function renderStatic() {
+    document.documentElement.lang = LANG === 'pt' ? 'pt-BR' : LANG;
+    document.title = t('docTitle');
+    document.getElementById('hTitle').textContent = t('hTitle');
+    document.getElementById('hSub').textContent = t('hSub');
+    document.getElementById('csTitle').textContent = t('csTitle');
+    document.getElementById('csSub').textContent = t('csSub');
+    document.getElementById('mTitle').textContent = t('mTitle');
+    document.getElementById('mSub').textContent = t('mSub');
+    document.getElementById('mCta').textContent = t('mCta');
+    document.getElementById('mContact').textContent = t('mContact');
+
+    const flags = [
+        { lang: 'pt', code: 'br', price: 'R$ — Mercado Pago' },
+        { lang: 'en', code: 'us', price: 'US$ — Stripe' },
+        { lang: 'es', code: 'es', price: 'US$ — Stripe' }
+    ];
+    document.getElementById('countryFlags').innerHTML = flags.map(f =>
+        '<a class="flag-btn' + (f.lang === LANG ? ' active' : '') + '" href="planos.html?lang=' + f.lang + '">' +
+        '<span class="flag"><img src="https://flagcdn.com/w80/' + f.code + '.png" alt="' + f.lang + '"></span>' +
+        '<span class="flag-price">' + f.price + '</span></a>'
+    ).join('');
+
+    const grid = document.getElementById('plansGrid');
+    grid.innerHTML = '';
+    PLAN_KEYS.forEach((key, i) => {
+        const featured = (i === 1) ? ' featured' : '';
+        const badge = (i === 1) ? '<div class="plan-badge">' + t('badge') + '</div>' : '';
+        grid.innerHTML += '<div class="plan-card' + featured + '">' + badge +
+            '<h3>' + planName(key) + '</h3>' +
+            '<div class="plan-price">' + P.plans[key] + '</div>' +
+            '<div class="plan-per">' + t('perDay').replace('{p}', P.perDay[key]) + '</div>' +
+            '<button class="btn btn-primary" style="width:100%;margin-top:16px;" onclick="openCheckout(\'' + key + '\')">' + t('buy') + '</button>' +
+            '</div>';
+    });
+
+    let tableHtml = '<tr><th></th>';
+    PLAN_KEYS.forEach(k => { tableHtml += '<th>' + planName(k) + '</th>'; });
+    tableHtml += '</tr>';
+    [1, 2, 3].forEach(c => {
+        tableHtml += '<tr><td>' + t('acct' + c) + '</td>';
+        PLAN_KEYS.forEach(k => { tableHtml += '<td>' + P.multi[k + '_' + c] + '</td>'; });
+        tableHtml += '</tr>';
+    });
+    document.getElementById('multiTable').innerHTML = tableHtml;
+
+    document.getElementById('multiModalContent').innerHTML =
+        '<h2>' + t('buildTitle') + '</h2>' +
+        '<p class="plan-name">' + t('buildSub') + '</p>' +
+        '<div class="multi-tabs">' +
+            '<button class="multi-tab active" onclick="switchTab(1)">' + t('acct1') + '</button>' +
+            '<button class="multi-tab" onclick="switchTab(2)">' + t('acct2') + '</button>' +
+            '<button class="multi-tab" onclick="switchTab(3)">' + t('acct3') + '</button>' +
+        '</div>' +
+        '<div class="multi-select-wrap"><select id="multiPlanSelect" onchange="updateMultiPrice()"></select></div>' +
+        '<div class="price-display" id="multiPriceDisplay"></div>' +
+        '<div class="info-box"><strong>' + t('helpTitle') + '</strong><br>' +
+            t('help1') + '<br>' + t('help2') + '<br>' + t('help3') + '</div>' +
+        '<div class="profile-fields" id="profileFieldsContainer"></div>' +
+        '<label>' + t('emailLabel') + '</label>' +
+        '<input type="email" id="multiEmail" placeholder="' + t('emailPh') + '">' +
+        '<div class="warning">' + t('warning') + '</div>' +
+        '<div class="btn-row">' +
+            '<button class="btn-modal btn-secondary" onclick="closeMultiModal()">' + t('cancel') + '</button>' +
+            '<button class="btn-modal btn-primary" onclick="submitMultiCheckout()">' + t('pay') + '</button>' +
+        '</div>';
+}
+
+function checkoutExtra() {
+    return IS_INTL ? { provider: 'stripe', lang: LANG } : {};
+}
 
 function switchTab(tab) {
     currentTab = tab;
     document.querySelectorAll('.multi-tab').forEach((el, i) => el.classList.toggle('active', i + 1 === tab));
     const select = document.getElementById('multiPlanSelect');
     select.innerHTML = '';
-    TAB_PLANS[tab].forEach(p => { const opt = document.createElement('option'); opt.value = p.value; opt.textContent = p.label; select.appendChild(opt); });
+    PLAN_KEYS.forEach(k => {
+        const opt = document.createElement('option');
+        opt.value = k + '_' + tab;
+        opt.textContent = multiOptionLabel(k, tab);
+        select.appendChild(opt);
+    });
     updateMultiPrice();
 }
 
 function openMultiCheckout() {
+    switchTab(1);
     document.getElementById('multiModalOverlay').classList.add('active');
-    updateMultiPrice();
 }
 
 function closeMultiModal() {
@@ -257,12 +414,16 @@ function closeMultiModal() {
 }
 
 function updateMultiPrice() {
-    const select = document.getElementById('multiPlanSelect');
-    const info = MULTI_PRICES[select.value];
-    document.getElementById('multiPriceDisplay').innerHTML = '<div class="amount">' + info.price + '</div><div class="desc">' + info.label + '</div>';
-    let html = '<label>Profile Codes *</label>';
-    for (let i = 0; i < info.count; i++) {
-        html += '<div class="profile-field-row"><label>Conta ' + (i + 1) + '</label><input type="text" placeholder="Ex: a1b2c3d4e5f6a7b8" maxlength="20"></div>';
+    const value = document.getElementById('multiPlanSelect').value;
+    const [planKey, countStr] = value.split('_');
+    const count = parseInt(countStr, 10);
+    document.getElementById('multiPriceDisplay').innerHTML =
+        '<div class="amount">' + P.multi[value] + '</div>' +
+        '<div class="desc">' + multiLabel(planKey, count) + (IS_INTL ? ' — USD (Stripe)' : '') + '</div>';
+    let html = '<label>' + t('profileCodesLabel') + '</label>';
+    for (let i = 0; i < count; i++) {
+        html += '<div class="profile-field-row"><label>' + t('accountLabel') + (i + 1) + '</label>' +
+            '<input type="text" placeholder="' + t('pcPh') + '" maxlength="20"></div>';
     }
     document.getElementById('profileFieldsContainer').innerHTML = html;
 }
@@ -273,20 +434,33 @@ async function submitMultiCheckout() {
     const inputs = document.querySelectorAll('#profileFieldsContainer input[type="text"]');
     const profileCodes = [];
     inputs.forEach(inp => { const val = inp.value.trim(); if (val) profileCodes.push(val); });
-    if (profileCodes.length === 0 || !email) { alert('Preencha todos os campos'); return; }
-    if (new Set(profileCodes).size !== profileCodes.length) { alert('Profile Codes duplicados.'); return; }
-    for (const pc of profileCodes) { if (!/^[0-9a-f]{16}$/i.test(pc)) { alert('Profile Code inválido: ' + pc); return; } }
+    if (profileCodes.length === 0 || !email) { alert(t('fillAll')); return; }
+    if (new Set(profileCodes).size !== profileCodes.length) { alert(t('dupCodes')); return; }
+    for (const pc of profileCodes) { if (!/^[0-9a-f]{16}$/i.test(pc)) { alert(t('invalidPC') + pc); return; } }
     const btn = document.querySelector('#multiModalOverlay .btn-primary');
-    btn.disabled = true; btn.textContent = 'Redirecionando...';
+    btn.disabled = true; btn.textContent = t('redirecting');
     const modal = document.getElementById('multiModalContent');
     const originalHtml = modal.innerHTML;
-    modal.innerHTML = '<div class="loading">Redirecionando para o pagamento seguro...<br><br>Aguarde alguns segundos.</div>';
+    modal.innerHTML = '<div class="loading">' + t('loading') + '</div>';
     try {
-        const resp = await fetch(API_HOST + '/api/m3q/checkout-multi', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ plan, profileCodes, email }) });
+        const resp = await fetch(API_HOST + '/api/m3q/checkout-multi', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(Object.assign({ plan, profileCodes, email }, checkoutExtra()))
+        });
         const data = await resp.json();
-        if (!data.valid) { modal.innerHTML = originalHtml; btn.disabled = false; btn.textContent = 'Pagar'; alert(data.error || 'Erro'); return; }
+        if (!data.valid) {
+            modal.innerHTML = originalHtml;
+            btn.disabled = false; btn.textContent = t('pay');
+            alert((data.error || t('errPrefix')));
+            return;
+        }
         if (data.checkoutUrl) window.location.href = data.checkoutUrl;
-    } catch (e) { modal.innerHTML = originalHtml; btn.disabled = false; btn.textContent = 'Pagar'; alert('Erro de conexão.'); }
+    } catch (e) {
+        modal.innerHTML = originalHtml;
+        btn.disabled = false; btn.textContent = t('pay');
+        alert(t('connErr'));
+    }
 }
 
 document.getElementById('multiModalOverlay').addEventListener('click', function(e) { if (e.target === this) closeMultiModal(); });
@@ -294,22 +468,22 @@ document.getElementById('multiModalOverlay').addEventListener('click', function(
 function openCheckout(plan) {
     selectedPlan = plan;
     document.getElementById('modalContent').innerHTML = `
-        <h2>Comprar Licença</h2>
-        <div class="plan-name">${PLAN_LABELS[plan]} - ${PLAN_PRICES[plan]}</div>
+        <h2>${t('modalTitle')}</h2>
+        <div class="plan-name">${planName(plan)} - ${P.plans[plan]}</div>
         <div class="info-box">
-            <strong>Como obter seu Profile Code:</strong><br>
-            1. Abra o TBG no Gladiatus<br>
-            2. Vá na aba <strong>Sistema</strong><br>
-            3. Copie seu <strong>Profile Code</strong>
+            <strong>${t('helpTitle')}</strong><br>
+            ${t('help1')}<br>
+            ${t('help2')}<br>
+            ${t('help3')}
         </div>
-        <label>Profile Code *</label>
-        <input type="text" id="fProfileCode" placeholder="Ex: a1b2c3d4e5f6a7b8" autocomplete="off">
-        <label>Email *</label>
-        <input type="email" id="fEmail" placeholder="seu@email.com" autocomplete="email">
-        <div class="warning">ATENÇÃO: Insira o Profile Code CORRETO. Após o pagamento, a licença será vinculada ao perfil informado. Não é possível trocar após o pagamento.</div>
+        <label>${t('profileLabel')}</label>
+        <input type="text" id="fProfileCode" placeholder="${t('pcPh')}" autocomplete="off">
+        <label>${t('emailLabel')}</label>
+        <input type="email" id="fEmail" placeholder="${t('emailPh')}" autocomplete="email">
+        <div class="warning">${t('warning')}</div>
         <div class="btn-row">
-            <button class="btn-modal btn-secondary" onclick="closeModal()">Cancelar</button>
-            <button class="btn-modal btn-primary" id="btnContinue" onclick="submitCheckout()">Ir para pagamento</button>
+            <button class="btn-modal btn-secondary" onclick="closeModal()">${t('cancel')}</button>
+            <button class="btn-modal btn-primary" id="btnContinue" onclick="submitCheckout()">${t('goPay')}</button>
         </div>`;
     document.getElementById('modalOverlay').classList.add('active');
 }
@@ -321,40 +495,47 @@ document.getElementById('modalOverlay').addEventListener('click', function(e) { 
 async function submitCheckout() {
     const profileCode = document.getElementById('fProfileCode').value.trim();
     const email = document.getElementById('fEmail').value.trim();
-    if (!profileCode || !email) { alert('Preencha todos os campos'); return; }
-    if (!/^[0-9a-f]{16}$/i.test(profileCode)) { alert('Profile Code inválido.'); return; }
+    if (!profileCode || !email) { alert(t('fillAll')); return; }
+    if (!/^[0-9a-f]{16}$/i.test(profileCode)) { alert(t('invalidPC') + profileCode); return; }
     const btn = document.getElementById('btnContinue');
-    btn.disabled = true; btn.textContent = 'Redirecionando...';
+    btn.disabled = true; btn.textContent = t('redirecting');
     const modal = document.getElementById('modalContent');
-    modal.innerHTML = '<div class="loading">Redirecionando para o pagamento seguro...<br><br>Aguarde alguns segundos.</div>';
+    modal.innerHTML = '<div class="loading">' + t('loading') + '</div>';
     try {
-        const resp = await fetch(API_HOST + '/api/m3q/checkout', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ plan: selectedPlan, profileCode, email }) });
+        const resp = await fetch(API_HOST + '/api/m3q/checkout', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(Object.assign({ plan: selectedPlan, profileCode, email }, checkoutExtra()))
+        });
         const data = await resp.json();
-        if (!data.valid) { modal.innerHTML = '<h2>Erro</h2><div class="error-msg">' + (data.error || 'Erro') + '</div><div class="btn-row"><button class="btn-modal btn-secondary" onclick="closeModal()">Fechar</button></div>'; return; }
-        if (data.checkoutUrl) window.location.href = data.checkoutUrl;
-    } catch (e) { modal.innerHTML = '<h2>Erro</h2><div class="error-msg">Erro de conexão.</div><div class="btn-row"><button class="btn-modal btn-secondary" onclick="closeModal()">Fechar</button></div>'; }
+        if (!data.valid) {
+            modal.innerHTML = '<h2>' + t('errPrefix') + '</h2><div class="error-msg">' + (data.error || t('errPrefix')) + '</div><div class="btn-row"><button class="btn-modal btn-secondary" onclick="closeModal()">' + t('cancel') + '</button></div>';
+            return;
+        }
+        if (data.checkoutUrl) {
+            window.location.href = data.checkoutUrl;
+        } else {
+            modal.innerHTML = '<h2>' + t('paymentCreated') + '</h2><div class="success-msg">' + t('paymentIdText') + data.paymentId + '</div><div class="info-box">' + t('checkEmailNote') + '</div><div class="btn-row"><button class="btn-modal btn-secondary" onclick="closeModal()">' + t('cancel') + '</button></div>';
+        }
+    } catch (e) {
+        modal.innerHTML = '<h2>' + t('errPrefix') + '</h2><div class="error-msg">' + t('connErr') + '</div><div class="btn-row"><button class="btn-modal btn-secondary" onclick="closeModal()">' + t('cancel') + '</button></div>';
+    }
 }
 
-updateMultiPrice();
+renderStatic();
+switchTab(1);
 
 (function() {
-    const params = new URLSearchParams(window.location.search);
-    const status = params.get('status');
+    const status = _q.get('status');
     if (!status) return;
     const banner = document.createElement('div');
     banner.style.cssText = 'position:fixed;top:0;left:0;right:0;padding:16px;text-align:center;font-size:16px;font-weight:bold;z-index:9999;';
     if (status === 'success') {
-        banner.style.background = '#1a5c1a';
-        banner.style.color = '#fff';
-        banner.textContent = '✅ Pagamento aprovado! Sua licença será ativada em instantes. Volte para a extensão e clique em "Ativar Licença Paga".';
+        banner.style.background = '#1a5c1a'; banner.style.color = '#fff'; banner.textContent = t('statusSuccess');
     } else if (status === 'pending') {
-        banner.style.background = '#b8860b';
-        banner.style.color = '#fff';
-        banner.textContent = '⏳ Pagamento pendente. Assim que for confirmado, sua licença será ativada automaticamente.';
+        banner.style.background = '#b8860b'; banner.style.color = '#fff'; banner.textContent = t('statusPending');
     } else {
-        banner.style.background = '#8b1a1a';
-        banner.style.color = '#fff';
-        banner.textContent = '❌ Pagamento cancelado. Você pode tentar novamente quando quiser.';
+        banner.style.background = '#8b1a1a'; banner.style.color = '#fff'; banner.textContent = t('statusCancel');
     }
     document.body.insertBefore(banner, document.body.firstChild);
     setTimeout(() => { banner.style.transition = 'opacity 0.5s'; banner.style.opacity = '0'; setTimeout(() => banner.remove(), 500); }, 8000);
