@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang= pt-BR>
+<html lang="pt-BR">
 <head>
-<meta charset=UTF-8>
-<meta name=viewport content=width=device-width initial-scale=1.0>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>TBG — Atualizações | Top Bot Gladiatus</title>
-<link rel=stylesheet href=css/style.css>
+<link rel="stylesheet" href="css/style.css">
 <style>
 .changelog-page { padding: 100px 20px 60px; max-width: 800px; margin: 0 auto; }
 .changelog-content { background: #0a1628; border: 1px solid #1a3a5a; border-radius: 12px; padding: 40px; }
@@ -28,128 +28,129 @@
 
 <nav class="nav">
     <div class="nav-container">
-        <a href=/ class="nav-logo"><img src=assets/botao_128.png alt=TBG class="logo-img"><span class="logo-text">Top Bot Gladiatus</span></a>
+        <a href="/" class="nav-logo"><img src="assets/botao_128.png" alt="TBG" class="logo-img"><span class="logo-text">Top Bot Gladiatus</span></a>
         <div class="nav-links">
-            <a href=/download.html>Download</a>
-            <a href=/planos.html>Planos</a>
-            <a href=/#features>Recursos</a>
-            <a href=/atualizacoes.html>Atualizações</a>
-            <a href=/faq.html>FAQ</a>
-            <a href=/privacy.html>Privacidade</a>
+            <a href="/download.html">Download</a>
+            <a href="/planos.html" data-i18n="navPlans">Planos</a>
+            <a href="/#features" data-i18n="navFeatures">Recursos</a>
+            <a href="/atualizacoes.html" data-i18n="navUpdates">Atualizações</a>
+            <a href="/faq.html">FAQ</a>
+            <a href="/privacy.html" data-i18n="navPrivacy">Privacidade</a>
         </div>
-        <a href=/download.html class="nav-cta">Baixar TBG</a>
+        <div class="nav-lang" data-lang-flags></div>
+        <a href="/download.html" class="nav-cta" data-i18n="navCta">Baixar TBG</a>
     </div>
 </nav>
 
 <section class="changelog-page">
     <div class="changelog-content">
-        <h1>Atualizações do TBG</h1>
-        <p class="intro">Este documento reúne todas as alterações realizadas no TBG.</p>
+        <h1 data-i18n="title">Atualizações do TBG</h1>
+        <p class="intro" data-i18n="intro">Este documento reúne todas as alterações realizadas no TBG.</p>
 
         <div class="changelog-version">
             <div class="changelog-version-header">
-                <span class="ver-tag">Versão 1.0.13</span>
+                <span class="ver-tag" data-i18n="ver113">Versão 1.0.13</span>
                 <span class="ver-date">07/10/2026</span>
             </div>
 
-            <h2><span class="cat-emoji">✨</span>Adicionado</h2>
+            <h2><span class="cat-emoji">✨</span><span data-i18n="catAdd">Adicionado</span></h2>
             <ul>
-                <li><strong>Forja</strong>
+                <li><strong data-i18n="mtForge">Forja</strong>
                     <ul>
-                        <li>Novo simulador de forja, agora você escolhe a % de cada cor que quer nos seus itens. O simulador irá mostrar quantos bens são necessários para atingi-la.</li>
+                        <li data-i18n="it113_1">Novo simulador de forja, agora você escolhe a % de cada cor que quer nos seus itens. O simulador irá mostrar quantos bens são necessários para atingi-la.</li>
                     </ul>
                 </li>
-                <li><strong>Sistema de pausa</strong>
+                <li><strong data-i18n="mtPauseSys">Sistema de pausa</strong>
                     <ul>
-                        <li>Novo modo de pausa, agora podemos determinar um horário fixo para o bot pausar. Defina uma janela de tempo e quando atingir o horário ele irá prevalecer e pausar o bot.</li>
+                        <li data-i18n="it113_2">Novo modo de pausa, agora podemos determinar um horário fixo para o bot pausar. Defina uma janela de tempo e quando atingir o horário ele irá prevalecer e pausar o bot.</li>
                     </ul>
                 </li>
-                <li><strong>Mercado Geral</strong>
+                <li><strong data-i18n="mtGMarket">Mercado Geral</strong>
                     <ul>
-                        <li>Ao passar o mouse em cima de bens de forja, irá mostrar os bens que você já possui no Horreum.</li>
+                        <li data-i18n="it113_3">Ao passar o mouse em cima de bens de forja, irá mostrar os bens que você já possui no Horreum.</li>
                     </ul>
                 </li>
             </ul>
 
-            <h2><span class="cat-emoji">&#9881;</span>Modificado</h2>
+            <h2><span class="cat-emoji">&#9881;</span><span data-i18n="catMod">Modificado</span></h2>
             <ul>
-                <li><strong>Forja</strong>
+                <li><strong data-i18n="mtForge">Forja</strong>
                     <ul>
-                        <li>Alteração de layout: agora as cores são quadradinhos clicáveis.</li>
-                        <li>2 abas no simulador de bens: uma por cor, outra por %.</li>
+                        <li data-i18n="it113_4">Alteração de layout: agora as cores são quadradinhos clicáveis.</li>
+                        <li data-i18n="it113_5">2 abas no simulador de bens: uma por cor, outra por %.</li>
                     </ul>
                 </li>
             </ul>
 
-            <h2><span class="cat-emoji">&#128295;</span>Correções</h2>
+            <h2><span class="cat-emoji">&#128295;</span><span data-i18n="catFix">Correções</span></h2>
             <ul>
-                <li><strong>Sistema de relogin</strong>
+                <li><strong data-i18n="mtRelogin">Sistema de relogin</strong>
                     <ul>
-                        <li>Corrigido quando o jogo cai e volta para o lobby, não estava realizando o relogin na conta.</li>
+                        <li data-i18n="it113_6">Corrigido quando o jogo cai e volta para o lobby, não estava realizando o relogin na conta.</li>
                     </ul>
                 </li>
             </ul>
 
-            <h2><span class="cat-emoji">&#9881;</span>Melhorias</h2>
+            <h2><span class="cat-emoji">&#9881;</span><span data-i18n="catImpr">Melhorias</span></h2>
             <ul>
-                <li>Fluxo do bot foi otimizado para executar ações essenciais primeiro e depois as de menor importância.</li>
+                <li data-i18n="it113_7">Fluxo do bot foi otimizado para executar ações essenciais primeiro e depois as de menor importância.</li>
             </ul>
         </div>
 
         <div class="changelog-version">
             <div class="changelog-version-header">
-                <span class="ver-tag">Versão 1.0.12</span>
+                <span class="ver-tag" data-i18n="ver112">Versão 1.0.12</span>
                 <span class="ver-date">28/09/2026</span>
             </div>
 
-            <h2><span class="cat-emoji">✨</span>Adicionado</h2>
+            <h2><span class="cat-emoji">✨</span><span data-i18n="catAdd">Adicionado</span></h2>
             <ul>
-                <li><strong>Sistema</strong>
+                <li><strong data-i18n="mtSystem">Sistema</strong>
                     <ul>
-                        <li>Adicionado botões de importar e exportar suas configurações em arquivo. Agora podemos salvar em nuvem ou local</li>
+                        <li data-i18n="it112_1">Adicionado botões de importar e exportar suas configurações em arquivo. Agora podemos salvar em nuvem ou local</li>
                     </ul>
                 </li>
-                <li><strong>Cura</strong>
+                <li><strong data-i18n="mtHeal">Cura</strong>
                     <ul>
-                        <li>Agora temos opção de pausar o bot apenas na expedição e arena, quando estiver sem curas</li>
+                        <li data-i18n="it112_2">Agora temos opção de pausar o bot apenas na expedição e arena, quando estiver sem curas</li>
                     </ul>
                 </li>
-                <li><strong>Venda automática</strong>
+                <li><strong data-i18n="mtAutoSell">Venda automática</strong>
                     <ul>
-                        <li>Agora temos um botão para NÃO vender ITENS que não temos o pergaminho aprendido. Antes apenas pergaminhos não eram vendidos.</li>
+                        <li data-i18n="it112_3">Agora temos um botão para NÃO vender ITENS que não temos o pergaminho aprendido. Antes apenas pergaminhos não eram vendidos.</li>
                     </ul>
                 </li>
             </ul>
 
-            <h2><span class="cat-emoji">&#9881;</span>Melhorias</h2>
+            <h2><span class="cat-emoji">&#9881;</span><span data-i18n="catImpr">Melhorias</span></h2>
             <ul>
-                <li>Vários módulos tiveram otimizações no código, o que faz o TBG executar tudo mais fluido, rápido e consistente</li>
+                <li data-i18n="it112_4">Vários módulos tiveram otimizações no código, o que faz o TBG executar tudo mais fluido, rápido e consistente</li>
             </ul>
 
-            <h2><span class="cat-emoji">&#9881;</span>Modificado</h2>
+            <h2><span class="cat-emoji">&#9881;</span><span data-i18n="catMod">Modificado</span></h2>
             <ul>
-                <li><strong>Menu Sistema e Missões</strong>
+                <li><strong data-i18n="mtSysMissions">Menu Sistema e Missões</strong>
                     <ul>
-                        <li>Layout melhorado, agora está compacto e mais simples.</li>
+                        <li data-i18n="it112_5">Layout melhorado, agora está compacto e mais simples.</li>
                     </ul>
                 </li>
             </ul>
 
-            <h2><span class="cat-emoji">&#128295;</span>Correções</h2>
+            <h2><span class="cat-emoji">&#128295;</span><span data-i18n="catFix">Correções</span></h2>
             <ul>
-                <li><strong>Forja</strong>
+                <li><strong data-i18n="mtForge">Forja</strong>
                     <ul>
-                        <li>Erros de exibição após inserir recursos parciais no executor foram corrigidos</li>
+                        <li data-i18n="it112_6">Erros de exibição após inserir recursos parciais no executor foram corrigidos</li>
                     </ul>
                 </li>
-                <li><strong>Painel de controle no mercado da aliança</strong>
+                <li><strong data-i18n="mtAMControl">Painel de controle no mercado da aliança</strong>
                     <ul>
-                        <li>Não era detectado em outros idiomas, apenas pt-BR.</li>
+                        <li data-i18n="it112_7">Não era detectado em outros idiomas, apenas pt-BR.</li>
                     </ul>
                 </li>
-                <li><strong>Pausa manual</strong>
+                <li><strong data-i18n="mtManualPause">Pausa manual</strong>
                     <ul>
-                        <li>O bot não lia os pontos corretamente para ignorar as pausas quando os pontos eram configurados nas omissões de pausa.</li>
+                        <li data-i18n="it112_8">O bot não lia os pontos corretamente para ignorar as pausas quando os pontos eram configurados nas omissões de pausa.</li>
                     </ul>
                 </li>
             </ul>
@@ -157,55 +158,55 @@
 
         <div class="changelog-version">
             <div class="changelog-version-header">
-                <span class="ver-tag">Versão 1.0.11</span>
+                <span class="ver-tag" data-i18n="ver111">Versão 1.0.11</span>
                 <span class="ver-date">10/09/2026</span>
             </div>
 
-            <h2><span class="cat-emoji">✨</span>Adicionado</h2>
+            <h2><span class="cat-emoji">✨</span><span data-i18n="catAdd">Adicionado</span></h2>
             <ul>
-                <li><strong>Forja</strong>
+                <li><strong data-i18n="mtForge">Forja</strong>
                     <ul>
-                        <li>Planejador de itens — Simule sua % de sucesso para forjar um item. Monte listas para deixar salvos os itens que pretende forjar.</li>
-                        <li>Comparador de equipamentos — Compara seus itens atuais com de forjas futuras. Suas listas salvas podem ser comparadas com os equipamentos atuais.</li>
+                        <li data-i18n="it111_1">Planejador de itens — Simule sua % de sucesso para forjar um item. Monte listas para deixar salvos os itens que pretende forjar.</li>
+                        <li data-i18n="it111_2">Comparador de equipamentos — Compara seus itens atuais com de forjas futuras. Suas listas salvas podem ser comparadas com os equipamentos atuais.</li>
                     </ul>
                 </li>
-                <li><strong>Aliança</strong>
+                <li><strong data-i18n="mtAlliance">Aliança</strong>
                     <ul>
-                        <li>Mestre e adms agora podem adicionar o membro e já colocar no cargo sem precisar ir ao painel de adm da aliança.</li>
+                        <li data-i18n="it111_3">Mestre e adms agora podem adicionar o membro e já colocar no cargo sem precisar ir ao painel de adm da aliança.</li>
                     </ul>
                 </li>
-                <li><strong>Câmara do Tesouro</strong>
+                <li><strong data-i18n="mtTreasure">Câmara do Tesouro</strong>
                     <ul>
-                        <li>Filtro por recompensas e abertura automática dos baús.</li>
+                        <li data-i18n="it111_4">Filtro por recompensas e abertura automática dos baús.</li>
                     </ul>
                 </li>
-                <li><strong>Sistema</strong>
+                <li><strong data-i18n="mtSystem">Sistema</strong>
                     <ul>
-                        <li>Agora suas configurações podem ser salvas e restauradas diretamente da nuvem.</li>
+                        <li data-i18n="it111_5">Agora suas configurações podem ser salvas e restauradas diretamente da nuvem.</li>
                     </ul>
                 </li>
             </ul>
 
-            <h2><span class="cat-emoji">&#9881;</span>Modificado</h2>
+            <h2><span class="cat-emoji">&#9881;</span><span data-i18n="catMod">Modificado</span></h2>
             <ul>
-                <li><strong>Forja</strong>
+                <li><strong data-i18n="mtForge">Forja</strong>
                     <ul>
-                        <li>Visual alterado nos: Simuladores de bens de forja e Qualidade.</li>
-                        <li>Executor: Nome alterado para "Executor do plano".</li>
+                        <li data-i18n="it111_6">Visual alterado nos: Simuladores de bens de forja e Qualidade.</li>
+                        <li data-i18n="it111_7">Executor: Nome alterado para "Executor do plano".</li>
                     </ul>
                 </li>
-                <li><strong>TBG</strong>
+                <li><strong data-i18n="mtTBG">TBG</strong>
                     <ul>
-                        <li>Novo ícone do TBG nas extensões instaladas.</li>
+                        <li data-i18n="it111_8">Novo ícone do TBG nas extensões instaladas.</li>
                     </ul>
                 </li>
             </ul>
 
-            <h2><span class="cat-emoji">&#9881;</span>Melhorias</h2>
+            <h2><span class="cat-emoji">&#9881;</span><span data-i18n="catImpr">Melhorias</span></h2>
             <ul>
-                <li><strong>Textos e traduções</strong>
+                <li><strong data-i18n="mtTexts">Textos e traduções</strong>
                     <ul>
-                        <li>Corrigidas traduções pendentes ou erradas nos idiomas.</li>
+                        <li data-i18n="it111_9">Corrigidas traduções pendentes ou erradas nos idiomas.</li>
                     </ul>
                 </li>
             </ul>
@@ -213,96 +214,96 @@
 
         <div class="changelog-version">
             <div class="changelog-version-header">
-                <span class="ver-tag">Versão 1.0.10</span>
+                <span class="ver-tag" data-i18n="ver110">Versão 1.0.10</span>
                 <span class="ver-date">03/09/2026</span>
             </div>
 
-            <h2><span class="cat-emoji">✨</span>Adicionado</h2>
+            <h2><span class="cat-emoji">✨</span><span data-i18n="catAdd">Adicionado</span></h2>
             <ul>
-                <li><strong>Biblioteca da aliança</strong>
+                <li><strong data-i18n="mtAllLib">Biblioteca da aliança</strong>
                     <ul>
-                        <li>Foi adicionado um painel, onde mestre e adms podem apagar as receitas não utilizadas de forma rápida.</li>
+                        <li data-i18n="it110_1">Foi adicionado um painel, onde mestre e adms podem apagar as receitas não utilizadas de forma rápida.</li>
                     </ul>
                 </li>
-                <li><strong>Mercado da aliança</strong>
+                <li><strong data-i18n="mtAMarket">Mercado da aliança</strong>
                     <ul>
-                        <li>Foi adicionado um painel de busca nos logs do mercado, agora podemos buscar itens perdidos, comprados errados etc.. basta usar os filtros disponíveis.</li>
+                        <li data-i18n="it110_2">Foi adicionado um painel de busca nos logs do mercado, agora podemos buscar itens perdidos, comprados errados etc.. basta usar os filtros disponíveis.</li>
                     </ul>
                 </li>
             </ul>
 
-            <h2><span class="cat-emoji">&#128295;</span>Corrigido</h2>
+            <h2><span class="cat-emoji">&#128295;</span><span data-i18n="catFixed">Corrigido</span></h2>
             <ul>
-                <li><strong>Rotacionar pacotes</strong>
+                <li><strong data-i18n="mtRotate">Rotacionar pacotes</strong>
                     <ul>
-                        <li>Quando tinha itens empilhados o bot não estava renovando eles.</li>
+                        <li data-i18n="it110_3">Quando tinha itens empilhados o bot não estava renovando eles.</li>
                     </ul>
                 </li>
             </ul>
 
-            <h2><span class="cat-emoji">&#9881;</span>Modificado</h2>
+            <h2><span class="cat-emoji">&#9881;</span><span data-i18n="catMod">Modificado</span></h2>
             <ul>
-                <li><strong>Módulo cura</strong>
+                <li><strong data-i18n="mtHealModule">Módulo cura</strong>
                     <ul>
-                        <li>Seu layout foi modificado para melhorar a interface das configurações.</li>
+                        <li data-i18n="it110_4">Seu layout foi modificado para melhorar a interface das configurações.</li>
                     </ul>
                 </li>
             </ul>
 
-            <h2><span class="cat-emoji">&#9881;</span>Melhorias</h2>
+            <h2><span class="cat-emoji">&#9881;</span><span data-i18n="catImpr">Melhorias</span></h2>
             <ul>
-                <li><strong>Renovação de pacote</strong>
+                <li><strong data-i18n="mtPkgRenew">Renovação de pacote</strong>
                     <ul>
-                        <li>Adicionado mais uma otimização para rotacionar mais rápido os itens nos pacotes.</li>
+                        <li data-i18n="it110_5">Adicionado mais uma otimização para rotacionar mais rápido os itens nos pacotes.</li>
                     </ul>
                 </li>
-                <li><strong>Ativação de alças</strong>
+                <li><strong data-i18n="mtHandlesAct">Ativação de alças</strong>
                     <ul>
-                        <li>Adicionado mais uma otimização para ativar mais rápido as alças.</li>
+                        <li data-i18n="it110_6">Adicionado mais uma otimização para ativar mais rápido as alças.</li>
                     </ul>
                 </li>
-                <li><strong>TBG</strong>
+                <li><strong data-i18n="mtTBG">TBG</strong>
                     <ul>
-                        <li>O Código do TBG foi revisado, foram aplicadas melhorias internas gerais para manutenção e otimizações atuais e futuras.</li>
+                        <li data-i18n="it110_7">O Código do TBG foi revisado, foram aplicadas melhorias internas gerais para manutenção e otimizações atuais e futuras.</li>
                     </ul>
                 </li>
             </ul>
 
-            <p style="color: #e74c3c; font-style: italic; margin: 12px 0;">Com as melhorias citadas acima, usuários não verão nada novo, foi apenas otimizações feitas no código.</p>
+            <p style="color: #e74c3c; font-style: italic; margin: 12px 0;" data-i18n="noteOpt">Com as melhorias citadas acima, usuários não verão nada novo, foi apenas otimizações feitas no código.</p>
         </div>
 
         <div class="changelog-version">
             <div class="changelog-version-header">
-                <span class="ver-tag">Versão 1.0.9</span>
+                <span class="ver-tag" data-i18n="ver109">Versão 1.0.9</span>
                 <span class="ver-date">27/08/2026</span>
             </div>
 
-            <h2><span class="cat-emoji">&#9881;</span>Melhorias</h2>
+            <h2><span class="cat-emoji">&#9881;</span><span data-i18n="catImpr">Melhorias</span></h2>
             <ul>
-                <li><strong>Guardar ouro.</strong>
+                <li><strong data-i18n="mtGoldSave">Guardar ouro.</strong>
                     <ul>
-                        <li>Novo modo de buscas para evitar itens perdidos quando usamos o mercado da aliança.</li>
+                        <li data-i18n="it109_1">Novo modo de buscas para evitar itens perdidos quando usamos o mercado da aliança.</li>
                     </ul>
                 </li>
-                <li><strong>Renovações de pacotes.</strong>
+                <li><strong data-i18n="mtPkgRenews">Renovações de pacotes.</strong>
                     <ul>
-                        <li>Novo modo de renovar os itens, faz a renovação ser mais rápida.</li>
+                        <li data-i18n="it109_2">Novo modo de renovar os itens, faz a renovação ser mais rápida.</li>
                     </ul>
                 </li>
-                <li><strong>Ativação de alças.</strong>
+                <li><strong data-i18n="mtHandlesAct2">Ativação de alças.</strong>
                     <ul>
-                        <li>Novo modo de ativar alças, faz as ativações serem feitas mais rápida.</li>
+                        <li data-i18n="it109_3">Novo modo de ativar alças, faz as ativações serem feitas mais rápida.</li>
                     </ul>
                 </li>
             </ul>
 
-            <p style="color: #e74c3c; font-style: italic; margin: 12px 0;">Com as melhorias citadas acima, usuários não verão nada novo, foi apenas otimizações feitas no código.</p>
+            <p style="color: #e74c3c; font-style: italic; margin: 12px 0;" data-i18n="noteOpt">Com as melhorias citadas acima, usuários não verão nada novo, foi apenas otimizações feitas no código.</p>
 
-            <h2><span class="cat-emoji">&#128295;</span>Correções</h2>
+            <h2><span class="cat-emoji">&#128295;</span><span data-i18n="catFix">Correções</span></h2>
             <ul>
-                <li><strong>Saque extra.</strong>
+                <li><strong data-i18n="mtExtraW">Saque extra.</strong>
                     <ul>
-                        <li>Não era detectado quando usando o Traje Hard, voltava valores errado e o clique ia no saque errado.</li>
+                        <li data-i18n="it109_4">Não era detectado quando usando o Traje Hard, voltava valores errado e o clique ia no saque errado.</li>
                     </ul>
                 </li>
             </ul>
@@ -310,73 +311,73 @@
 
         <div class="changelog-version">
             <div class="changelog-version-header">
-                <span class="ver-tag">Versão 1.0.8</span>
+                <span class="ver-tag" data-i18n="ver108">Versão 1.0.8</span>
                 <span class="ver-date">25/08/2026</span>
             </div>
 
-            <h2><span class="cat-emoji">✨</span>Adicionado</h2>
+            <h2><span class="cat-emoji">✨</span><span data-i18n="catAdd">Adicionado</span></h2>
             <ul>
-                <li><strong>Forja</strong>
+                <li><strong data-i18n="mtForge">Forja</strong>
                     <ul>
-                        <li>Planejador de forjas: Você consegue verificar a porcentagem % do item que está programando para forjar.</li>
-                        <li>Executor de forjas: Após planejar basta escolher quais bens e cores quer inserir, o bot irá mover os itens e qualidades selecionadas para forja.</li>
-                        <li>Recursos do horreum: Quando você passar o mouse em cima do bem de forja, irá ser mostrado quanto de cada cor daquele tipo você já possui em seu horreum.</li>
-                        <li>Botão de busca no mercado geral: Com 1 clique você realiza a busca pelos itens que faltam da sua forja no mercado geral.</li>
-                        <li>Botão adicionar último item: Com 1 clique você coloca o mesmo item que usou da última vez após selecionar prefixo, sufixo e o tipo.</li>
+                        <li data-i18n="it108_1">Planejador de forjas: Você consegue verificar a porcentagem % do item que está programando para forjar.</li>
+                        <li data-i18n="it108_2">Executor de forjas: Após planejar basta escolher quais bens e cores quer inserir, o bot irá mover os itens e qualidades selecionadas para forja.</li>
+                        <li data-i18n="it108_3">Recursos do horreum: Quando você passar o mouse em cima do bem de forja, irá ser mostrado quanto de cada cor daquele tipo você já possui em seu horreum.</li>
+                        <li data-i18n="it108_4">Botão de busca no mercado geral: Com 1 clique você realiza a busca pelos itens que faltam da sua forja no mercado geral.</li>
+                        <li data-i18n="it108_5">Botão adicionar último item: Com 1 clique você coloca o mesmo item que usou da última vez após selecionar prefixo, sufixo e o tipo.</li>
                     </ul>
                 </li>
             </ul>
 
-            <h2><span class="cat-emoji">&#128295;</span>Correções</h2>
+            <h2><span class="cat-emoji">&#128295;</span><span data-i18n="catFix">Correções</span></h2>
             <ul>
-                <li>Comprar itens do leilão, não buscavam corretamente os itens quando tinham condições.</li>
-                <li>Widgets Leilão e Fundição, aumentavam de tamanho sozinho.</li>
-                <li>Itens festivos eram devolvidos incorretamente no mercado da aliança.</li>
-                <li>Evento invasão, modo maximizar xp corrigido onde o bot ia para outras ações e não finaliza os pontos do evento em sequência.</li>
+                <li data-i18n="it108_6">Comprar itens do leilão, não buscavam corretamente os itens quando tinham condições.</li>
+                <li data-i18n="it108_7">Widgets Leilão e Fundição, aumentavam de tamanho sozinho.</li>
+                <li data-i18n="it108_8">Itens festivos eram devolvidos incorretamente no mercado da aliança.</li>
+                <li data-i18n="it108_9">Evento invasão, modo maximizar xp corrigido onde o bot ia para outras ações e não finaliza os pontos do evento em sequência.</li>
             </ul>
 
-            <h2><span class="cat-emoji">&#9881;</span>Melhorias</h2>
+            <h2><span class="cat-emoji">&#9881;</span><span data-i18n="catImpr">Melhorias</span></h2>
             <ul>
-                <li>Foi feita a otimização de alguns módulos para deixar o processo de vender itens, detectar itens para fundição etc.. muito mais rápido.</li>
+                <li data-i18n="it108_10">Foi feita a otimização de alguns módulos para deixar o processo de vender itens, detectar itens para fundição etc.. muito mais rápido.</li>
             </ul>
         </div>
 
         <div class="changelog-version">
             <div class="changelog-version-header">
-                <span class="ver-tag">Versão 1.0.7</span>
+                <span class="ver-tag" data-i18n="ver107">Versão 1.0.7</span>
                 <span class="ver-date">23/08/2026</span>
             </div>
 
-            <h2><span class="cat-emoji">&#128295;</span>Correções</h2>
+            <h2><span class="cat-emoji">&#128295;</span><span data-i18n="catFix">Correções</span></h2>
             <ul>
-                <li><strong>Guardar ouro</strong>
+                <li><strong data-i18n="mtGoldSave2">Guardar ouro</strong>
                     <ul>
-                        <li>Itens no mercado da aliança não estavam sendo removidos dos pacotes pendentes.</li>
+                        <li data-i18n="it107_1">Itens no mercado da aliança não estavam sendo removidos dos pacotes pendentes.</li>
                     </ul>
                 </li>
-                <li><strong>Alças</strong>
+                <li><strong data-i18n="mtHandles">Alças</strong>
                     <ul>
-                        <li>O bot pegava dos pacotes, mesmo o efeito já estando ativo, o que fazia alças ficarem na mochila.</li>
+                        <li data-i18n="it107_2">O bot pegava dos pacotes, mesmo o efeito já estando ativo, o que fazia alças ficarem na mochila.</li>
                     </ul>
                 </li>
-                <li><strong>Atualização de versões</strong>
+                <li><strong data-i18n="mtVersionUpd">Atualização de versões</strong>
                     <ul>
-                        <li>Mensagem de atualização do TBG não era exibida aos jogadores.</li>
+                        <li data-i18n="it107_3">Mensagem de atualização do TBG não era exibida aos jogadores.</li>
                     </ul>
                 </li>
-                <li><strong>Duplo clique</strong>
+                <li><strong data-i18n="mtDblClick">Duplo clique</strong>
                     <ul>
-                        <li>Ao mover os itens não empilhava itens iguais.</li>
+                        <li data-i18n="it107_4">Ao mover os itens não empilhava itens iguais.</li>
                     </ul>
                 </li>
-                <li><strong>Submundo</strong>
+                <li><strong data-i18n="mtUnderworld">Submundo</strong>
                     <ul>
-                        <li>Se nenhum traje fosse configurado, causava loop tentando a troca antes de entrar no submundo.</li>
+                        <li data-i18n="it107_5">Se nenhum traje fosse configurado, causava loop tentando a troca antes de entrar no submundo.</li>
                     </ul>
                 </li>
-                <li><strong>Regras e condições</strong>
+                <li><strong data-i18n="mtRules">Regras e condições</strong>
                     <ul>
-                        <li>Filtros e condições de todos os módulos que criam regras foram expandidos e padronizados.</li>
+                        <li data-i18n="it107_6">Filtros e condições de todos os módulos que criam regras foram expandidos e padronizados.</li>
                     </ul>
                 </li>
             </ul>
@@ -384,83 +385,83 @@
 
         <div class="changelog-version">
             <div class="changelog-version-header">
-                <span class="ver-tag">Versão 1.0.6</span>
+                <span class="ver-tag" data-i18n="ver106">Versão 1.0.6</span>
                 <span class="ver-date">21/08/2026</span>
             </div>
 
-            <h2><span class="cat-emoji">✨</span>Adicionado</h2>
+            <h2><span class="cat-emoji">✨</span><span data-i18n="catAdd">Adicionado</span></h2>
             <ul>
-                <li><strong>Nova informação dos atributos</strong>
+                <li><strong data-i18n="mtAttrInfo">Nova informação dos atributos</strong>
                     <ul>
-                        <li>Bloqueio, dano crítico e cura crítica.</li>
-                        <li>Agora você vê valor atual e valor necessário para o máximo.</li>
+                        <li data-i18n="it106_1">Bloqueio, dano crítico e cura crítica.</li>
+                        <li data-i18n="it106_2">Agora você vê valor atual e valor necessário para o máximo.</li>
                     </ul>
                 </li>
-                <li><strong>Níveis máximo de itens</strong>
+                <li><strong data-i18n="mtItemLevels">Níveis máximo de itens</strong>
                     <ul>
-                        <li>Em visão geral, você vê níveis máximos de uso dos itens.</li>
+                        <li data-i18n="it106_3">Em visão geral, você vê níveis máximos de uso dos itens.</li>
                     </ul>
                 </li>
-                <li><strong>Comprar itens Leilão e Lojas</strong>
+                <li><strong data-i18n="mtBuyAH">Comprar itens Leilão e Lojas</strong>
                     <ul>
-                        <li>Adicionado opções para vender itens e/ou pegar ouro dos pacotes para dar lances ou comprar das lojas.</li>
-                        <li>Adicionado condições para buscar itens no leilão, filtros por nome, nível etc.</li>
+                        <li data-i18n="it106_4">Adicionado opções para vender itens e/ou pegar ouro dos pacotes para dar lances ou comprar das lojas.</li>
+                        <li data-i18n="it106_5">Adicionado condições para buscar itens no leilão, filtros por nome, nível etc.</li>
                     </ul>
                 </li>
-                <li><strong>Engrenagem no inventário</strong>
+                <li><strong data-i18n="mtInventoryGear">Engrenagem no inventário</strong>
                     <ul>
-                        <li>Opção de mostrar ou ocultar informações nativas do jogo nas mochilas.</li>
+                        <li data-i18n="it106_6">Opção de mostrar ou ocultar informações nativas do jogo nas mochilas.</li>
                     </ul>
                 </li>
-                <li><strong>Aliança</strong>
+                <li><strong data-i18n="mtAlliance">Aliança</strong>
                     <ul>
-                        <li>Adicionado informações no livro de doações.</li>
-                        <li>Adicionado informação de quanto falta de ouro para o próximo up.</li>
-                        <li>Adicionado seletor de desconto para eventos no custo para ups.</li>
+                        <li data-i18n="it106_7">Adicionado informações no livro de doações.</li>
+                        <li data-i18n="it106_8">Adicionado informação de quanto falta de ouro para o próximo up.</li>
+                        <li data-i18n="it106_9">Adicionado seletor de desconto para eventos no custo para ups.</li>
                     </ul>
                 </li>
             </ul>
 
-            <h2><span class="cat-emoji">&#128295;</span>Correções</h2>
+            <h2><span class="cat-emoji">&#128295;</span><span data-i18n="catFix">Correções</span></h2>
             <ul>
-                <li>Alças às vezes não filtrava corretamente para sua ativação.</li>
-                <li>Bancada automática não usava bens de forja branco.</li>
+                <li data-i18n="it106_10">Alças às vezes não filtrava corretamente para sua ativação.</li>
+                <li data-i18n="it106_11">Bancada automática não usava bens de forja branco.</li>
             </ul>
 
-            <h2><span class="cat-emoji">&#9881;</span>Modificado</h2>
+            <h2><span class="cat-emoji">&#9881;</span><span data-i18n="catMod">Modificado</span></h2>
             <ul>
-                <li>No menu compra e vendas, o leilão passou por uma modificação visual para facilitar seus filtros e buscas.</li>
-                <li>Estado que o bot agia durante as pausas programadas.</li>
-                <li>Widget das lojas agora mostra o tempo apenas da loja visitada.</li>
+                <li data-i18n="it106_12">No menu compra e vendas, o leilão passou por uma modificação visual para facilitar seus filtros e buscas.</li>
+                <li data-i18n="it106_13">Estado que o bot agia durante as pausas programadas.</li>
+                <li data-i18n="it106_14">Widget das lojas agora mostra o tempo apenas da loja visitada.</li>
             </ul>
         </div>
 
         <div class="changelog-version">
             <div class="changelog-version-header">
-                <span class="ver-tag">Versão 1.0.5</span>
+                <span class="ver-tag" data-i18n="ver105">Versão 1.0.5</span>
                 <span class="ver-date">18/08/2026</span>
             </div>
 
-            <h2><span class="cat-emoji">✨</span>Adicionado</h2>
+            <h2><span class="cat-emoji">✨</span><span data-i18n="catAdd">Adicionado</span></h2>
             <ul>
-                <li><strong>Aviso de atualização</strong>
+                <li><strong data-i18n="mtUpdateWarn">Aviso de atualização</strong>
                     <ul>
-                        <li>O TBG agora avisa quando há uma nova versão disponível.</li>
-                        <li>Botão direto para baixar a nova versão.</li>
+                        <li data-i18n="it105_1">O TBG agora avisa quando há uma nova versão disponível.</li>
+                        <li data-i18n="it105_2">Botão direto para baixar a nova versão.</li>
                     </ul>
                 </li>
-                <li><strong>Eventos</strong>
+                <li><strong data-i18n="mtEvents">Eventos</strong>
                     <ul>
-                        <li>Agora uma mensagem aparece quando o modo Maximizar XP está ativo.</li>
+                        <li data-i18n="it105_3">Agora uma mensagem aparece quando o modo Maximizar XP está ativo.</li>
                     </ul>
                 </li>
             </ul>
 
-            <h2><span class="cat-emoji">&#128295;</span>Correções</h2>
+            <h2><span class="cat-emoji">&#128295;</span><span data-i18n="catFix">Correções</span></h2>
             <ul>
-                <li><strong>Fundição</strong>
+                <li><strong data-i18n="mtSmelt">Fundição</strong>
                     <ul>
-                        <li>Itens não são mais derretidos após desativar o módulo.</li>
+                        <li data-i18n="it105_4">Itens não são mais derretidos após desativar o módulo.</li>
                     </ul>
                 </li>
             </ul>
@@ -468,59 +469,59 @@
 
         <div class="changelog-version">
             <div class="changelog-version-header">
-                <span class="ver-tag">Versão 1.0.4</span>
+                <span class="ver-tag" data-i18n="ver104">Versão 1.0.4</span>
                 <span class="ver-date">17/08/2026</span>
             </div>
 
-            <h2><span class="cat-emoji">&#9881;</span>Modificados</h2>
+            <h2><span class="cat-emoji">&#9881;</span><span data-i18n="catModP">Modificados</span></h2>
             <ul>
-                <li><strong>Menu e design de eventos</strong>
+                <li><strong data-i18n="mtMenuEvents">Menu e design de eventos</strong>
                     <ul>
-                        <li>Todo o menu passou por uma reforma com opções melhores.</li>
+                        <li data-i18n="it104_1">Todo o menu passou por uma reforma com opções melhores.</li>
                     </ul>
                 </li>
             </ul>
 
-            <h2><span class="cat-emoji">&#128295;</span>Correções</h2>
+            <h2><span class="cat-emoji">&#128295;</span><span data-i18n="catFix">Correções</span></h2>
             <ul>
-                <li><strong>Limite de alma no bot</strong>
+                <li><strong data-i18n="mtSoulBot">Limite de alma no bot</strong>
                     <ul>
-                        <li>Corrigido loop de cura ao comprar comida com Limite de alma no mercado.</li>
-                        <li>Corrigido bot tentando usar alças e óleos com Limite de alma.</li>
+                        <li data-i18n="it104_2">Corrigido loop de cura ao comprar comida com Limite de alma no mercado.</li>
+                        <li data-i18n="it104_3">Corrigido bot tentando usar alças e óleos com Limite de alma.</li>
                     </ul>
                 </li>
-                <li><strong>Guardar ouro no mercado da aliança</strong>
+                <li><strong data-i18n="mtGoldAMkt">Guardar ouro no mercado da aliança</strong>
                     <ul>
-                        <li>Corrigido problema onde pacotes não eram devolvidos ou ficavam no inventário.</li>
+                        <li data-i18n="it104_4">Corrigido problema onde pacotes não eram devolvidos ou ficavam no inventário.</li>
                     </ul>
                 </li>
             </ul>
 
-            <h2><span class="cat-emoji">✨</span>Adicionado</h2>
+            <h2><span class="cat-emoji">✨</span><span data-i18n="catAdd">Adicionado</span></h2>
             <ul>
-                <li><strong>Aviso de Limite de alma no Mercado Público</strong>
+                <li><strong data-i18n="mtSoulMkt">Aviso de Limite de alma no Mercado Público</strong>
                     <ul>
-                        <li>Itens destacados com faixa azul.</li>
-                        <li>Confirmação antes de comprar item com Limite de alma.</li>
+                        <li data-i18n="it104_5">Itens destacados com faixa azul.</li>
+                        <li data-i18n="it104_6">Confirmação antes de comprar item com Limite de alma.</li>
                     </ul>
                 </li>
-                <li><strong>Janelas personalizadas</strong>
+                <li><strong data-i18n="mtCustomWin">Janelas personalizadas</strong>
                     <ul>
-                        <li>Janelas de aviso e confirmação substituindo as padrão do navegador.</li>
-                        <li>Seguem o tema escolhido pelo usuário.</li>
+                        <li data-i18n="it104_7">Janelas de aviso e confirmação substituindo as padrão do navegador.</li>
+                        <li data-i18n="it104_8">Seguem o tema escolhido pelo usuário.</li>
                     </ul>
                 </li>
-                <li><strong>Eventos</strong>
+                <li><strong data-i18n="mtEvents">Eventos</strong>
                     <ul>
-                        <li>Separador de eventos : Normal e Especial</li>
-                        <li>Maximizar xp, agora o bot faz mais xp por rubis gastos</li>
-                        <li>Seletor e configurações individuais por evento</li>
+                        <li data-i18n="it104_9">Separador de eventos : Normal e Especial</li>
+                        <li data-i18n="it104_10">Maximizar xp, agora o bot faz mais xp por rubis gastos</li>
+                        <li data-i18n="it104_11">Seletor e configurações individuais por evento</li>
                     </ul>
                 </li>
-                <li><strong>Destaque para pergaminhos</strong>
+                <li><strong data-i18n="mtParch">Destaque para pergaminhos</strong>
                     <ul>
-                        <li>Adicionado modo para mostrar quais pergaminhos você possui ou não.</li>
-                        <li>Destaque visual para pergaminhos que não possui.</li>
+                        <li data-i18n="it104_12">Adicionado modo para mostrar quais pergaminhos você possui ou não.</li>
+                        <li data-i18n="it104_13">Destaque visual para pergaminhos que não possui.</li>
                     </ul>
                 </li>
             </ul>
@@ -528,71 +529,71 @@
 
         <div class="changelog-version">
             <div class="changelog-version-header">
-                <span class="ver-tag">Versão 1.0.3</span>
+                <span class="ver-tag" data-i18n="ver103">Versão 1.0.3</span>
                 <span class="ver-date">11/08/2026</span>
             </div>
 
-            <h2><span class="cat-emoji">✨</span>Adicionado</h2>
+            <h2><span class="cat-emoji">✨</span><span data-i18n="catAdd">Adicionado</span></h2>
             <ul>
-                <li><strong>Bag flutua automaticamente ao rolar a página</strong>
+                <li><strong data-i18n="mtBagFloat">Bag flutua automaticamente ao rolar a página</strong>
                     <ul>
-                        <li>Ao rolar a página, seu inventário continua sendo mostrado.</li>
+                        <li data-i18n="it103_1">Ao rolar a página, seu inventário continua sendo mostrado.</li>
                     </ul>
                 </li>
-                <li><strong>Sistema de atalhos</strong>
+                <li><strong data-i18n="mtShortcuts">Sistema de atalhos</strong>
                     <ul>
-                        <li>Barra fixa para atalhos da aliança e curas no leilão.</li>
-                        <li>Atalhos para os filtros nos pacotes, por itens ou cores.</li>
+                        <li data-i18n="it103_2">Barra fixa para atalhos da aliança e curas no leilão.</li>
+                        <li data-i18n="it103_3">Atalhos para os filtros nos pacotes, por itens ou cores.</li>
                     </ul>
                 </li>
-                <li><strong>Melhoria no visual dos pacotes</strong>
+                <li><strong data-i18n="mtPkgVisual">Melhoria no visual dos pacotes</strong>
                     <ul>
-                        <li>Filtros agora são exibidos ao lado do inventário.</li>
-                        <li>Ações rápidas do TBG melhoradas.</li>
-                        <li>Melhoria de visualização e compactação de espaço e itens.</li>
+                        <li data-i18n="it103_4">Filtros agora são exibidos ao lado do inventário.</li>
+                        <li data-i18n="it103_5">Ações rápidas do TBG melhoradas.</li>
+                        <li data-i18n="it103_6">Melhoria de visualização e compactação de espaço e itens.</li>
                     </ul>
                 </li>
-                <li><strong>Melhoria visual em relatórios — Arena & Circus</strong>
+                <li><strong data-i18n="mtRepArena">Melhoria visual em relatórios — Arena & Circus</strong>
                     <ul>
-                        <li>Botão de contra-ataque.</li>
-                        <li>Lista de ataques melhorada.</li>
+                        <li data-i18n="it103_7">Botão de contra-ataque.</li>
+                        <li data-i18n="it103_8">Lista de ataques melhorada.</li>
                     </ul>
                 </li>
-                <li><strong>Melhoria visual em relatórios — Expedição & Masmorra</strong>
+                <li><strong data-i18n="mtRepExp">Melhoria visual em relatórios — Expedição & Masmorra</strong>
                     <ul>
-                        <li>Itens ganhos agora são visíveis ao passar o mouse.</li>
+                        <li data-i18n="it103_9">Itens ganhos agora são visíveis ao passar o mouse.</li>
                     </ul>
                 </li>
-                <li><strong>Melhoria visual nos Mercadores / Lojas</strong>
+                <li><strong data-i18n="mtMerchants">Melhoria visual nos Mercadores / Lojas</strong>
                     <ul>
-                        <li>Itens com rubis agora são mostrados.</li>
-                        <li>Melhoria visual quando não possuir ouro/rubis para comprar o item.</li>
+                        <li data-i18n="it103_10">Itens com rubis agora são mostrados.</li>
+                        <li data-i18n="it103_11">Melhoria visual quando não possuir ouro/rubis para comprar o item.</li>
                     </ul>
                 </li>
-                <li><strong>Mercado geral e Mercado da aliança</strong>
+                <li><strong data-i18n="mtMarkets">Mercado geral e Mercado da aliança</strong>
                     <ul>
-                        <li>Botão Cancelar todos — com 1 clique você cancela todos os itens que você ofertou.</li>
-                        <li>Botão Cancelar selecionados — você escolhe os itens que deseja cancelar.</li>
-                        <li>Botão Oferta rápida — vender item e deixar listado no mercado da aliança.</li>
-                        <li>Botão Dividir — dividir item empilhado nos slots vazios do inventário.</li>
+                        <li data-i18n="it103_12">Botão Cancelar todos — com 1 clique você cancela todos os itens que você ofertou.</li>
+                        <li data-i18n="it103_13">Botão Cancelar selecionados — você escolhe os itens que deseja cancelar.</li>
+                        <li data-i18n="it103_14">Botão Oferta rápida — vender item e deixar listado no mercado da aliança.</li>
+                        <li data-i18n="it103_15">Botão Dividir — dividir item empilhado nos slots vazios do inventário.</li>
                     </ul>
                 </li>
-                <li><strong>Panteão / Missões</strong>
+                <li><strong data-i18n="mtPantheon">Panteão / Missões</strong>
                     <ul>
-                        <li>Indicador de tempo para próxima missão disponível.</li>
-                        <li>Indicador de máximas missões completadas.</li>
-                        <li>Indicador de missões disponíveis para serem aceitas.</li>
-                        <li>Agrupamento de missões do mesmo tipo.</li>
+                        <li data-i18n="it103_16">Indicador de tempo para próxima missão disponível.</li>
+                        <li data-i18n="it103_17">Indicador de máximas missões completadas.</li>
+                        <li data-i18n="it103_18">Indicador de missões disponíveis para serem aceitas.</li>
+                        <li data-i18n="it103_19">Agrupamento de missões do mesmo tipo.</li>
                     </ul>
                 </li>
-                <li><strong>Mensagens</strong>
+                <li><strong data-i18n="mtMessages">Mensagens</strong>
                     <ul>
-                        <li>Melhoria na visualização de batalhas de aliança.</li>
+                        <li data-i18n="it103_20">Melhoria na visualização de batalhas de aliança.</li>
                     </ul>
                 </li>
-                <li><strong>Leilão</strong>
+                <li><strong data-i18n="mtAuction">Leilão</strong>
                     <ul>
-                        <li>Agora é possível dar vários lances sem recarregar a página.</li>
+                        <li data-i18n="it103_21">Agora é possível dar vários lances sem recarregar a página.</li>
                     </ul>
                 </li>
             </ul>
@@ -600,74 +601,74 @@
 
         <div class="changelog-version">
             <div class="changelog-version-header">
-                <span class="ver-tag">Versão 1.0.2</span>
+                <span class="ver-tag" data-i18n="ver102">Versão 1.0.2</span>
                 <span class="ver-date">07/08/2026</span>
             </div>
 
-            <h2><span class="cat-emoji">&#128295;</span>Correções</h2>
+            <h2><span class="cat-emoji">&#128295;</span><span data-i18n="catFix">Correções</span></h2>
             <ul>
-                <li>Corrigido problema onde o ouro não atualizava em tempo real após uma compra ou venda.</li>
-                <li>Corrigido problema onde frases dos status do bot eram aplicadas incorretamente.</li>
-                <li>Corrigido looping no mercado da aliança quando não encontrava itens válidos.</li>
+                <li data-i18n="it102_1">Corrigido problema onde o ouro não atualizava em tempo real após uma compra ou venda.</li>
+                <li data-i18n="it102_2">Corrigido problema onde frases dos status do bot eram aplicadas incorretamente.</li>
+                <li data-i18n="it102_3">Corrigido looping no mercado da aliança quando não encontrava itens válidos.</li>
             </ul>
 
-            <h2><span class="cat-emoji">✨</span>Adicionado</h2>
+            <h2><span class="cat-emoji">✨</span><span data-i18n="catAdd">Adicionado</span></h2>
             <ul>
-                <li>Novas frases de status para melhor feedback visual.</li>
+                <li data-i18n="it102_4">Novas frases de status para melhor feedback visual.</li>
             </ul>
 
-            <h2><span class="cat-emoji">&#9881;</span>Modificado</h2>
+            <h2><span class="cat-emoji">&#9881;</span><span data-i18n="catMod">Modificado</span></h2>
             <ul>
-                <li>Menu configurações do TBG saiu de diversos para sistema.</li>
+                <li data-i18n="it102_5">Menu configurações do TBG saiu de diversos para sistema.</li>
             </ul>
         </div>
 
         <div class="changelog-version">
             <div class="changelog-version-header">
-                <span class="ver-tag">Versão 1.0.1</span>
+                <span class="ver-tag" data-i18n="ver101">Versão 1.0.1</span>
                 <span class="ver-date">12/07/2026</span>
             </div>
 
-            <h2><span class="cat-emoji">&#128295;</span>Correções</h2>
+            <h2><span class="cat-emoji">&#128295;</span><span data-i18n="catFix">Correções</span></h2>
             <ul>
-                <li>Corrigido problema quando o navegador deixava aba inativa.</li>
-                <li>Corrigido problema onde o bot retomava em página desatualizada após pausa.</li>
+                <li data-i18n="it101_1">Corrigido problema quando o navegador deixava aba inativa.</li>
+                <li data-i18n="it101_2">Corrigido problema onde o bot retomava em página desatualizada após pausa.</li>
             </ul>
         </div>
 
         <div class="changelog-version">
             <div class="changelog-version-header">
-                <span class="ver-tag">Versão 1.0.0</span>
+                <span class="ver-tag" data-i18n="ver100">Versão 1.0.0</span>
                 <span class="ver-date">09/07/2026</span>
             </div>
 
-            <h2><span class="cat-emoji">✨</span>Adicionado</h2>
+            <h2><span class="cat-emoji">✨</span><span data-i18n="catAdd">Adicionado</span></h2>
             <ul>
-                <li>Expedição automática.</li>
-                <li>Arena e Circus automáticos (mesmo servidor e provinciarum).</li>
-                <li>Masmorras automáticas (incluindo Masmorras Avançadas).</li>
-                <li>Eventos automáticos.</li>
-                <li>Cura automática utilizando comida do inventário, pacotes, loja e mercado.</li>
-                <li>Treinamento automático (atributo específico ou menor custo).</li>
-                <li>Missões automáticas com regras de filtragem.</li>
-                <li>Fundição automática com regras flexíveis.</li>
-                <li>Reparo automático de equipamentos.</li>
-                <li>Mercado Público e Mercado da Guild (compra, venda e ocultação de ouro).</li>
-                <li>Leilão automático com regras de filtragem e sistema de lances.</li>
-                <li>Busca e compra automática de mercadores.</li>
-                <li>Submundo automático (entrada, ataques e troca de traje).</li>
-                <li>Guild War automática.</li>
-                <li>Rotação automática de pacotes com regras flexíveis.</li>
-                <li>Venda automática de itens para a loja.</li>
-                <li>Aprendizado automático de pergaminhos.</li>
-                <li>Duplo clique para selecionar, abrir e consumir itens.</li>
-                <li>Sistema de pausa aleatória.</li>
-                <li>Destaque visual de itens por qualidade.</li>
-                <li>Suporte aos idiomas Português, English e Español.</li>
-                <li>Sistema de licenças com período de teste de 7 dias.</li>
-                <li>Backup de configurações por conta.</li>
-                <li>Importação e exportação de configurações.</li>
-                <li>Reset de configurações por módulo.</li>
+                <li data-i18n="it100_1">Expedição automática.</li>
+                <li data-i18n="it100_2">Arena e Circus automáticos (mesmo servidor e provinciarum).</li>
+                <li data-i18n="it100_3">Masmorras automáticas (incluindo Masmorras Avançadas).</li>
+                <li data-i18n="it100_4">Eventos automáticos.</li>
+                <li data-i18n="it100_5">Cura automática utilizando comida do inventário, pacotes, loja e mercado.</li>
+                <li data-i18n="it100_6">Treinamento automático (atributo específico ou menor custo).</li>
+                <li data-i18n="it100_7">Missões automáticas com regras de filtragem.</li>
+                <li data-i18n="it100_8">Fundição automática com regras flexíveis.</li>
+                <li data-i18n="it100_9">Reparo automático de equipamentos.</li>
+                <li data-i18n="it100_10">Mercado Público e Mercado da Guild (compra, venda e ocultação de ouro).</li>
+                <li data-i18n="it100_11">Leilão automático com regras de filtragem e sistema de lances.</li>
+                <li data-i18n="it100_12">Busca e compra automática de mercadores.</li>
+                <li data-i18n="it100_13">Submundo automático (entrada, ataques e troca de traje).</li>
+                <li data-i18n="it100_14">Guild War automática.</li>
+                <li data-i18n="it100_15">Rotação automática de pacotes com regras flexíveis.</li>
+                <li data-i18n="it100_16">Venda automática de itens para a loja.</li>
+                <li data-i18n="it100_17">Aprendizado automático de pergaminhos.</li>
+                <li data-i18n="it100_18">Duplo clique para selecionar, abrir e consumir itens.</li>
+                <li data-i18n="it100_19">Sistema de pausa aleatória.</li>
+                <li data-i18n="it100_20">Destaque visual de itens por qualidade.</li>
+                <li data-i18n="it100_21">Suporte aos idiomas Português, English e Español.</li>
+                <li data-i18n="it100_22">Sistema de licenças com período de teste de 7 dias.</li>
+                <li data-i18n="it100_23">Backup de configurações por conta.</li>
+                <li data-i18n="it100_24">Importação e exportação de configurações.</li>
+                <li data-i18n="it100_25">Reset de configurações por módulo.</li>
             </ul>
         </div>
     </div>
@@ -675,24 +676,548 @@
 
 <footer class="footer">
     <div class="footer-container">
-        <div class="footer-logo"><img src=assets/botao_128.png alt=TBG><span>Top Bot Gladiatus</span></div>
+        <div class="footer-logo"><img src="assets/botao_128.png" alt="TBG"><span>Top Bot Gladiatus</span></div>
         <div class="footer-links">
-            <a href=/download.html>Download</a>
-            <a href=/planos.html>Planos</a>
-            <a href=/atualizacoes.html>Atualizações</a>
-            <a href=/faq.html>FAQ</a>
-            <a href=/privacy.html>Privacidade</a>
+            <a href="/download.html">Download</a>
+            <a href="/planos.html" data-i18n="navPlans">Planos</a>
+            <a href="/atualizacoes.html" data-i18n="navUpdates">Atualizações</a>
+            <a href="/faq.html">FAQ</a>
+            <a href="/privacy.html" data-i18n="navPrivacy">Privacidade</a>
         </div>
         <div class="footer-contact">
-            <div class="footer-contact-label">Nos contate por email ou discord</div>
+            <div class="footer-contact-label" data-i18n="contactLabel">Nos contate por email ou discord</div>
             <div class="footer-contact-links">
-                <a href=mailto:topbotgladiatus@gmail.com>topbotgladiatus@gmail.com</a>
+                <a href="mailto:topbotgladiatus@gmail.com">topbotgladiatus@gmail.com</a>
                 <a class="discord-icon" href="https://discord.com/users/1576126122129752116" target="_blank" rel="noopener" title="Discord" aria-label="Discord"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M20.317 4.37a19.79 19.79 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.865-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.058a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028 14.09 14.09 0 0 0 1.226-1.994.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.3 12.3 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.84 19.84 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg></a>
             </div>
         </div>
     </div>
-    <div class="footer-copy">&copy; 2026 TBG. Todos os direitos reservados. Não afiliado à Gameforge.</div>
+    <div class="footer-copy" data-i18n="footerCopy">&copy; 2026 TBG. Todos os direitos reservados. Não afiliado à Gameforge.</div>
 </footer>
 
+<script>
+// ══════════════ TRADUÇÕES PT ══════════════
+window.SITE_I18N = {
+    pt: {
+        docTitle: 'TBG — Atualizações | Top Bot Gladiatus',
+        navPlans: 'Planos', navFeatures: 'Recursos', navUpdates: 'Atualizações',
+        navPrivacy: 'Privacidade', navCta: 'Baixar TBG',
+        title: 'Atualizações do TBG',
+        intro: 'Este documento reúne todas as alterações realizadas no TBG.',
+        catAdd: 'Adicionado', catMod: 'Modificado', catModP: 'Modificados',
+        catFix: 'Correções', catFixed: 'Corrigido', catImpr: 'Melhorias',
+        noteOpt: 'Com as melhorias citadas acima, usuários não verão nada novo, foi apenas otimizações feitas no código.',
+        ver113: 'Versão 1.0.13', ver112: 'Versão 1.0.12', ver111: 'Versão 1.0.11', ver110: 'Versão 1.0.10',
+        ver109: 'Versão 1.0.9', ver108: 'Versão 1.0.8', ver107: 'Versão 1.0.7', ver106: 'Versão 1.0.6',
+        ver105: 'Versão 1.0.5', ver104: 'Versão 1.0.4', ver103: 'Versão 1.0.3', ver102: 'Versão 1.0.2',
+        ver101: 'Versão 1.0.1', ver100: 'Versão 1.0.0',
+        mtForge: 'Forja', mtSystem: 'Sistema', mtHeal: 'Cura', mtAlliance: 'Aliança',
+        mtTBG: 'TBG', mtEvents: 'Eventos', mtAMarket: 'Mercado da aliança', mtGMarket: 'Mercado Geral',
+        mtSmelt: 'Fundição', mtPauseSys: 'Sistema de pausa', mtRelogin: 'Sistema de relogin',
+        mtSysMissions: 'Menu Sistema e Missões', mtAutoSell: 'Venda automática',
+        mtAMControl: 'Painel de controle no mercado da aliança', mtManualPause: 'Pausa manual',
+        mtTreasure: 'Câmara do Tesouro', mtAllLib: 'Biblioteca da aliança', mtRotate: 'Rotacionar pacotes',
+        mtHealModule: 'Módulo cura', mtPkgRenew: 'Renovação de pacote', mtHandlesAct: 'Ativação de alças',
+        mtTexts: 'Textos e traduções', mtGoldSave: 'Guardar ouro.', mtPkgRenews: 'Renovações de pacotes.',
+        mtHandlesAct2: 'Ativação de alças.', mtExtraW: 'Saque extra.', mtGoldSave2: 'Guardar ouro',
+        mtHandles: 'Alças', mtVersionUpd: 'Atualização de versões', mtDblClick: 'Duplo clique',
+        mtUnderworld: 'Submundo', mtRules: 'Regras e condições', mtAttrInfo: 'Nova informação dos atributos',
+        mtItemLevels: 'Níveis máximo de itens', mtBuyAH: 'Comprar itens Leilão e Lojas',
+        mtInventoryGear: 'Engrenagem no inventário', mtUpdateWarn: 'Aviso de atualização',
+        mtMenuEvents: 'Menu e design de eventos', mtSoulBot: 'Limite de alma no bot',
+        mtGoldAMkt: 'Guardar ouro no mercado da aliança', mtSoulMkt: 'Aviso de Limite de alma no Mercado Público',
+        mtCustomWin: 'Janelas personalizadas', mtParch: 'Destaque para pergaminhos',
+        mtBagFloat: 'Bag flutua automaticamente ao rolar a página', mtShortcuts: 'Sistema de atalhos',
+        mtPkgVisual: 'Melhoria no visual dos pacotes', mtRepArena: 'Melhoria visual em relatórios — Arena & Circus',
+        mtRepExp: 'Melhoria visual em relatórios — Expedição & Masmorra', mtMerchants: 'Melhoria visual nos Mercadores / Lojas',
+        mtMarkets: 'Mercado geral e Mercado da aliança', mtPantheon: 'Panteão / Missões',
+        mtMessages: 'Mensagens', mtAuction: 'Leilão',
+        it113_1: 'Novo simulador de forja, agora você escolhe a % de cada cor que quer nos seus itens. O simulador irá mostrar quantos bens são necessários para atingi-la.',
+        it113_2: 'Novo modo de pausa, agora podemos determinar um horário fixo para o bot pausar. Defina uma janela de tempo e quando atingir o horário ele irá prevalecer e pausar o bot.',
+        it113_3: 'Ao passar o mouse em cima de bens de forja, irá mostrar os bens que você já possui no Horreum.',
+        it113_4: 'Alteração de layout: agora as cores são quadradinhos clicáveis.',
+        it113_5: '2 abas no simulador de bens: uma por cor, outra por %.',
+        it113_6: 'Corrigido quando o jogo cai e volta para o lobby, não estava realizando o relogin na conta.',
+        it113_7: 'Fluxo do bot foi otimizado para executar ações essenciais primeiro e depois as de menor importância.',
+        it112_1: 'Adicionado botões de importar e exportar suas configurações em arquivo. Agora podemos salvar em nuvem ou local',
+        it112_2: 'Agora temos opção de pausar o bot apenas na expedição e arena, quando estiver sem curas',
+        it112_3: 'Agora temos um botão para NÃO vender ITENS que não temos o pergaminho aprendido. Antes apenas pergaminhos não eram vendidos.',
+        it112_4: 'Vários módulos tiveram otimizações no código, o que faz o TBG executar tudo mais fluido, rápido e consistente',
+        it112_5: 'Layout melhorado, agora está compacto e mais simples.',
+        it112_6: 'Erros de exibição após inserir recursos parciais no executor foram corrigidos',
+        it112_7: 'Não era detectado em outros idiomas, apenas pt-BR.',
+        it112_8: 'O bot não lia os pontos corretamente para ignorar as pausas quando os pontos eram configurados nas omissões de pausa.',
+        it111_1: 'Planejador de itens — Simule sua % de sucesso para forjar um item. Monte listas para deixar salvos os itens que pretende forjar.',
+        it111_2: 'Comparador de equipamentos — Compara seus itens atuais com de forjas futuras. Suas listas salvas podem ser comparadas com os equipamentos atuais.',
+        it111_3: 'Mestre e adms agora podem adicionar o membro e já colocar no cargo sem precisar ir ao painel de adm da aliança.',
+        it111_4: 'Filtro por recompensas e abertura automática dos baús.',
+        it111_5: 'Agora suas configurações podem ser salvas e restauradas diretamente da nuvem.',
+        it111_6: 'Visual alterado nos: Simuladores de bens de forja e Qualidade.',
+        it111_7: 'Executor: Nome alterado para "Executor do plano".',
+        it111_8: 'Novo ícone do TBG nas extensões instaladas.',
+        it111_9: 'Corrigidas traduções pendentes ou erradas nos idiomas.',
+        it110_1: 'Foi adicionado um painel, onde mestre e adms podem apagar as receitas não utilizadas de forma rápida.',
+        it110_2: 'Foi adicionado um painel de busca nos logs do mercado, agora podemos buscar itens perdidos, comprados errados etc.. basta usar os filtros disponíveis.',
+        it110_3: 'Quando tinha itens empilhados o bot não estava renovando eles.',
+        it110_4: 'Seu layout foi modificado para melhorar a interface das configurações.',
+        it110_5: 'Adicionado mais uma otimização para rotacionar mais rápido os itens nos pacotes.',
+        it110_6: 'Adicionado mais uma otimização para ativar mais rápido as alças.',
+        it110_7: 'O Código do TBG foi revisado, foram aplicadas melhorias internas gerais para manutenção e otimizações atuais e futuras.',
+        it109_1: 'Novo modo de buscas para evitar itens perdidos quando usamos o mercado da aliança.',
+        it109_2: 'Novo modo de renovar os itens, faz a renovação ser mais rápida.',
+        it109_3: 'Novo modo de ativar alças, faz as ativações serem feitas mais rápida.',
+        it109_4: 'Não era detectado quando usando o Traje Hard, voltava valores errado e o clique ia no saque errado.',
+        it108_1: 'Planejador de forjas: Você consegue verificar a porcentagem % do item que está programando para forjar.',
+        it108_2: 'Executor de forjas: Após planejar basta escolher quais bens e cores quer inserir, o bot irá mover os itens e qualidades selecionadas para forja.',
+        it108_3: 'Recursos do horreum: Quando você passar o mouse em cima do bem de forja, irá ser mostrado quanto de cada cor daquele tipo você já possui em seu horreum.',
+        it108_4: 'Botão de busca no mercado geral: Com 1 clique você realiza a busca pelos itens que faltam da sua forja no mercado geral.',
+        it108_5: 'Botão adicionar último item: Com 1 clique você coloca o mesmo item que usou da última vez após selecionar prefixo, sufixo e o tipo.',
+        it108_6: 'Comprar itens do leilão, não buscavam corretamente os itens quando tinham condições.',
+        it108_7: 'Widgets Leilão e Fundição, aumentavam de tamanho sozinho.',
+        it108_8: 'Itens festivos eram devolvidos incorretamente no mercado da aliança.',
+        it108_9: 'Evento invasão, modo maximizar xp corrigido onde o bot ia para outras ações e não finaliza os pontos do evento em sequência.',
+        it108_10: 'Foi feita a otimização de alguns módulos para deixar o processo de vender itens, detectar itens para fundição etc.. muito mais rápido.',
+        it107_1: 'Itens no mercado da aliança não estavam sendo removidos dos pacotes pendentes.',
+        it107_2: 'O bot pegava dos pacotes, mesmo o efeito já estando ativo, o que fazia alças ficarem na mochila.',
+        it107_3: 'Mensagem de atualização do TBG não era exibida aos jogadores.',
+        it107_4: 'Ao mover os itens não empilhava itens iguais.',
+        it107_5: 'Se nenhum traje fosse configurado, causava loop tentando a troca antes de entrar no submundo.',
+        it107_6: 'Filtros e condições de todos os módulos que criam regras foram expandidos e padronizados.',
+        it106_1: 'Bloqueio, dano crítico e cura crítica.',
+        it106_2: 'Agora você vê valor atual e valor necessário para o máximo.',
+        it106_3: 'Em visão geral, você vê níveis máximos de uso dos itens.',
+        it106_4: 'Adicionado opções para vender itens e/ou pegar ouro dos pacotes para dar lances ou comprar das lojas.',
+        it106_5: 'Adicionado condições para buscar itens no leilão, filtros por nome, nível etc.',
+        it106_6: 'Opção de mostrar ou ocultar informações nativas do jogo nas mochilas.',
+        it106_7: 'Adicionado informações no livro de doações.',
+        it106_8: 'Adicionado informação de quanto falta de ouro para o próximo up.',
+        it106_9: 'Adicionado seletor de desconto para eventos no custo para ups.',
+        it106_10: 'Alças às vezes não filtrava corretamente para sua ativação.',
+        it106_11: 'Bancada automática não usava bens de forja branco.',
+        it106_12: 'No menu compra e vendas, o leilão passou por uma modificação visual para facilitar seus filtros e buscas.',
+        it106_13: 'Estado que o bot agia durante as pausas programadas.',
+        it106_14: 'Widget das lojas agora mostra o tempo apenas da loja visitada.',
+        it105_1: 'O TBG agora avisa quando há uma nova versão disponível.',
+        it105_2: 'Botão direto para baixar a nova versão.',
+        it105_3: 'Agora uma mensagem aparece quando o modo Maximizar XP está ativo.',
+        it105_4: 'Itens não são mais derretidos após desativar o módulo.',
+        it104_1: 'Todo o menu passou por uma reforma com opções melhores.',
+        it104_2: 'Corrigido loop de cura ao comprar comida com Limite de alma no mercado.',
+        it104_3: 'Corrigido bot tentando usar alças e óleos com Limite de alma.',
+        it104_4: 'Corrigido problema onde pacotes não eram devolvidos ou ficavam no inventário.',
+        it104_5: 'Itens destacados com faixa azul.',
+        it104_6: 'Confirmação antes de comprar item com Limite de alma.',
+        it104_7: 'Janelas de aviso e confirmação substituindo as padrão do navegador.',
+        it104_8: 'Seguem o tema escolhido pelo usuário.',
+        it104_9: 'Separador de eventos : Normal e Especial',
+        it104_10: 'Maximizar xp, agora o bot faz mais xp por rubis gastos',
+        it104_11: 'Seletor e configurações individuais por evento',
+        it104_12: 'Adicionado modo para mostrar quais pergaminhos você possui ou não.',
+        it104_13: 'Destaque visual para pergaminhos que não possui.',
+        it103_1: 'Ao rolar a página, seu inventário continua sendo mostrado.',
+        it103_2: 'Barra fixa para atalhos da aliança e curas no leilão.',
+        it103_3: 'Atalhos para os filtros nos pacotes, por itens ou cores.',
+        it103_4: 'Filtros agora são exibidos ao lado do inventário.',
+        it103_5: 'Ações rápidas do TBG melhoradas.',
+        it103_6: 'Melhoria de visualização e compactação de espaço e itens.',
+        it103_7: 'Botão de contra-ataque.',
+        it103_8: 'Lista de ataques melhorada.',
+        it103_9: 'Itens ganhos agora são visíveis ao passar o mouse.',
+        it103_10: 'Itens com rubis agora são mostrados.',
+        it103_11: 'Melhoria visual quando não possuir ouro/rubis para comprar o item.',
+        it103_12: 'Botão Cancelar todos — com 1 clique você cancela todos os itens que você ofertou.',
+        it103_13: 'Botão Cancelar selecionados — você escolhe os itens que deseja cancelar.',
+        it103_14: 'Botão Oferta rápida — vender item e deixar listado no mercado da aliança.',
+        it103_15: 'Botão Dividir — dividir item empilhado nos slots vazios do inventário.',
+        it103_16: 'Indicador de tempo para próxima missão disponível.',
+        it103_17: 'Indicador de máximas missões completadas.',
+        it103_18: 'Indicador de missões disponíveis para serem aceitas.',
+        it103_19: 'Agrupamento de missões do mesmo tipo.',
+        it103_20: 'Melhoria na visualização de batalhas de aliança.',
+        it103_21: 'Agora é possível dar vários lances sem recarregar a página.',
+        it102_1: 'Corrigido problema onde o ouro não atualizava em tempo real após uma compra ou venda.',
+        it102_2: 'Corrigido problema onde frases dos status do bot eram aplicadas incorretamente.',
+        it102_3: 'Corrigido looping no mercado da aliança quando não encontrava itens válidos.',
+        it102_4: 'Novas frases de status para melhor feedback visual.',
+        it102_5: 'Menu configurações do TBG saiu de diversos para sistema.',
+        it101_1: 'Corrigido problema quando o navegador deixava aba inativa.',
+        it101_2: 'Corrigido problema onde o bot retomava em página desatualizada após pausa.',
+        it100_1: 'Expedição automática.',
+        it100_2: 'Arena e Circus automáticos (mesmo servidor e provinciarum).',
+        it100_3: 'Masmorras automáticas (incluindo Masmorras Avançadas).',
+        it100_4: 'Eventos automáticos.',
+        it100_5: 'Cura automática utilizando comida do inventário, pacotes, loja e mercado.',
+        it100_6: 'Treinamento automático (atributo específico ou menor custo).',
+        it100_7: 'Missões automáticas com regras de filtragem.',
+        it100_8: 'Fundição automática com regras flexíveis.',
+        it100_9: 'Reparo automático de equipamentos.',
+        it100_10: 'Mercado Público e Mercado da Guild (compra, venda e ocultação de ouro).',
+        it100_11: 'Leilão automático com regras de filtragem e sistema de lances.',
+        it100_12: 'Busca e compra automática de mercadores.',
+        it100_13: 'Submundo automático (entrada, ataques e troca de traje).',
+        it100_14: 'Guild War automática.',
+        it100_15: 'Rotação automática de pacotes com regras flexíveis.',
+        it100_16: 'Venda automática de itens para a loja.',
+        it100_17: 'Aprendizado automático de pergaminhos.',
+        it100_18: 'Duplo clique para selecionar, abrir e consumir itens.',
+        it100_19: 'Sistema de pausa aleatória.',
+        it100_20: 'Destaque visual de itens por qualidade.',
+        it100_21: 'Suporte aos idiomas Português, English e Español.',
+        it100_22: 'Sistema de licenças com período de teste de 7 dias.',
+        it100_23: 'Backup de configurações por conta.',
+        it100_24: 'Importação e exportação de configurações.',
+        it100_25: 'Reset de configurações por módulo.',
+        contactLabel: 'Nos contate por email ou discord',
+        footerCopy: '© 2026 TBG. Todos os direitos reservados. Não afiliado à Gameforge.'
+    },
+    // ══════════════ TRADUÇÕES EN ══════════════
+    en: {
+        docTitle: 'TBG — Updates | Top Bot Gladiatus',
+        navPlans: 'Plans', navFeatures: 'Features', navUpdates: 'Updates',
+        navPrivacy: 'Privacy', navCta: 'Download TBG',
+        title: 'TBG Updates',
+        intro: 'This document gathers all changes made to TBG.',
+        catAdd: 'Added', catMod: 'Changed', catModP: 'Changes',
+        catFix: 'Fixes', catFixed: 'Fixed', catImpr: 'Improvements',
+        noteOpt: 'With the improvements mentioned above, users will not see anything new — these were just code optimizations.',
+        ver113: 'Version 1.0.13', ver112: 'Version 1.0.12', ver111: 'Version 1.0.11', ver110: 'Version 1.0.10',
+        ver109: 'Version 1.0.9', ver108: 'Version 1.0.8', ver107: 'Version 1.0.7', ver106: 'Version 1.0.6',
+        ver105: 'Version 1.0.5', ver104: 'Version 1.0.4', ver103: 'Version 1.0.3', ver102: 'Version 1.0.2',
+        ver101: 'Version 1.0.1', ver100: 'Version 1.0.0',
+        mtForge: 'Forge', mtSystem: 'System', mtHeal: 'Healing', mtAlliance: 'Alliance',
+        mtTBG: 'TBG', mtEvents: 'Events', mtAMarket: 'Alliance Market', mtGMarket: 'General Market',
+        mtSmelt: 'Smelting', mtPauseSys: 'Pause system', mtRelogin: 'Relogin system',
+        mtSysMissions: 'System & Missions menu', mtAutoSell: 'Auto-sell',
+        mtAMControl: 'Control panel in alliance market', mtManualPause: 'Manual pause',
+        mtTreasure: 'Treasure Chamber', mtAllLib: 'Alliance library', mtRotate: 'Rotate packages',
+        mtHealModule: 'Healing module', mtPkgRenew: 'Package renewal', mtHandlesAct: 'Handle activation',
+        mtTexts: 'Texts and translations', mtGoldSave: 'Save gold.', mtPkgRenews: 'Package renewals.',
+        mtHandlesAct2: 'Handle activation.', mtExtraW: 'Extra withdrawal.', mtGoldSave2: 'Save gold',
+        mtHandles: 'Hangers', mtVersionUpd: 'Version update', mtDblClick: 'Double click',
+        mtUnderworld: 'Underworld', mtRules: 'Rules and conditions', mtAttrInfo: 'New attribute info',
+        mtItemLevels: 'Max item levels', mtBuyAH: 'Buy items Auction & Shops',
+        mtInventoryGear: 'Inventory gear', mtUpdateWarn: 'Update notice',
+        mtMenuEvents: 'Menu and events design', mtSoulBot: 'Soul limit in bot',
+        mtGoldAMkt: 'Gold saver in alliance market', mtSoulMkt: 'Soul Limit warning in Public Market',
+        mtCustomWin: 'Custom windows', mtParch: 'Scroll highlight',
+        mtBagFloat: 'Bag floats automatically on page scroll', mtShortcuts: 'Shortcut system',
+        mtPkgVisual: 'Package visual improvement', mtRepArena: 'Visual improvement in reports — Arena & Circus',
+        mtRepExp: 'Visual improvement in reports — Expedition & Dungeon', mtMerchants: 'Visual improvement in Merchants / Shops',
+        mtMarkets: 'General market and Alliance market', mtPantheon: 'Pantheon / Quests',
+        mtMessages: 'Messages', mtAuction: 'Auction',
+        it113_1: 'New forge simulator — now you choose the % of each color you want on your items. The simulator shows how many goods are needed to reach it.',
+        it113_2: 'New pause mode — you can now set a fixed time for the bot to pause. Define a time window and when it is reached, it will take over and pause the bot.',
+        it113_3: 'Hovering over forge goods shows the goods you already own in the Horreum.',
+        it113_4: 'Layout change: colors are now clickable squares.',
+        it113_5: '2 tabs in the goods simulator: one by color, one by %.',
+        it113_6: 'Fixed relogin when the game crashes and returns to the lobby — it was not relogging into the account.',
+        it113_7: 'Bot flow was optimized to run essential actions first, then less important ones.',
+        it112_1: 'Added buttons to import and export your settings to a file. You can now save to the cloud or locally',
+        it112_2: 'You can now pause the bot only during expedition and arena when out of heals',
+        it112_3: 'There is now a button to NOT sell ITEMS whose scroll you have not learned. Previously only scrolls were not sold.',
+        it112_4: 'Several modules got code optimizations, making TBG run everything smoother, faster and more consistent',
+        it112_5: 'Improved layout — now compact and simpler.',
+        it112_6: 'Display errors after inserting partial resources in the executor were fixed',
+        it112_7: 'It was not detected in other languages, only pt-BR.',
+        it112_8: 'The bot was not reading the points correctly to skip pauses when points were set in the pause omissions.',
+        it111_1: 'Item planner — Simulate your % of success for forging an item. Build lists to save the items you plan to forge.',
+        it111_2: 'Equipment comparer — Compares your current items with future forges. Your saved lists can be compared with current equipment.',
+        it111_3: 'Guild master and admins can now add a member and assign the rank without going to the alliance admin panel.',
+        it111_4: 'Reward filter and automatic chest opening.',
+        it111_5: 'Your settings can now be saved and restored directly from the cloud.',
+        it111_6: 'Visual changed in: Forge goods and Quality simulators.',
+        it111_7: 'Executor: Name changed to "Plan executor".',
+        it111_8: 'New TBG icon in installed extensions.',
+        it111_9: 'Pending or incorrect translations in the languages were fixed.',
+        it110_1: 'A panel was added where the master and admins can quickly delete unused recipes.',
+        it110_2: 'A search panel was added to the market logs — now we can search for lost items, wrongly purchased items, etc. Just use the available filters.',
+        it110_3: 'When there were stacked items the bot was not renewing them.',
+        it110_4: 'Its layout was changed to improve the settings interface.',
+        it110_5: 'Added another optimization to rotate items in packages faster.',
+        it110_6: 'Added another optimization to activate hangers faster.',
+        it110_7: 'The TBG code was reviewed and general internal improvements were applied for current and future maintenance and optimizations.',
+        it109_1: 'New search mode to avoid losing items when using the alliance market.',
+        it109_2: 'New item renewal mode — makes renewal faster.',
+        it109_3: 'New hanger activation mode — makes activations happen faster.',
+        it109_4: 'It was not detected when using the Hard Suit — it returned wrong values and the click went to the wrong withdrawal.',
+        it108_1: 'Forge planner: You can check the % of the item you are planning to forge.',
+        it108_2: 'Forge executor: After planning, just choose which goods and colors to insert — the bot will move the selected items and qualities to the forge.',
+        it108_3: 'Horreum resources: When you hover over a forge good, it shows how much of each color of that type you already own in your horreum.',
+        it108_4: 'Search button in the general market: With 1 click you search for the items missing from your forge in the general market.',
+        it108_5: 'Add last item button: With 1 click you add the same item you used last time after selecting prefix, suffix and type.',
+        it108_6: 'Buying auction items did not correctly fetch items when they had conditions.',
+        it108_7: 'Auction and Smelting widgets were growing in size on their own.',
+        it108_8: 'Festive items were being returned incorrectly in the alliance market.',
+        it108_9: 'Invasion event, maximize xp mode fixed — the bot was going to other actions and not finishing the event points in sequence.',
+        it108_10: 'Some modules were optimized to make selling items, detecting items for smelting, etc. much faster.',
+        it107_1: 'Items in the alliance market were not being removed from pending packages.',
+        it107_2: 'The bot was taking from packages even when the effect was already active, leaving hangers in the backpack.',
+        it107_3: 'The TBG update message was not being shown to players.',
+        it107_4: 'When moving items it did not stack identical items.',
+        it107_5: 'If no suit was configured, it caused a loop trying to swap before entering the underworld.',
+        it107_6: 'Filters and conditions of all rule-creating modules were expanded and standardized.',
+        it106_1: 'Block, critical damage and critical healing.',
+        it106_2: 'You now see current value and the value needed for max.',
+        it106_3: 'In overview, you see the max usage levels of items.',
+        it106_4: 'Added options to sell items and/or take gold from packages to bid or buy from shops.',
+        it106_5: 'Added conditions to search items in the auction, filters by name, level, etc.',
+        it106_6: 'Option to show or hide native game info in backpacks.',
+        it106_7: 'Added info to the donation book.',
+        it106_8: 'Added info on how much gold is missing for the next upgrade.',
+        it106_9: 'Added discount selector for events in upgrade cost.',
+        it106_10: 'Hangers sometimes did not filter correctly for activation.',
+        it106_11: 'Automatic workbench was not using white forge goods.',
+        it106_12: 'In the buy & sell menu, the auction got a visual change to make filters and searches easier.',
+        it106_13: 'State the bot acted during scheduled pauses.',
+        it106_14: 'Shops widget now shows time only for the visited shop.',
+        it105_1: 'TBG now notifies when a new version is available.',
+        it105_2: 'Direct button to download the new version.',
+        it105_3: 'A message now appears when Maximize XP mode is active.',
+        it105_4: 'Items are no longer melted after disabling the module.',
+        it104_1: 'The whole menu went through a redesign with better options.',
+        it104_2: 'Fixed healing loop when buying food with Soul Limit in the market.',
+        it104_3: 'Fixed bot trying to use hangers and oils with Soul Limit.',
+        it104_4: 'Fixed issue where packages were not returned or stayed in inventory.',
+        it104_5: 'Items highlighted with a blue strip.',
+        it104_6: 'Confirmation before buying an item with Soul Limit.',
+        it104_7: 'Warning and confirmation windows replacing the browser defaults.',
+        it104_8: 'They follow the theme chosen by the user.',
+        it104_9: 'Event separator: Normal and Special',
+        it104_10: 'Maximize xp — the bot now gets more xp per ruby spent',
+        it104_11: 'Selector and individual settings per event',
+        it104_12: 'Added mode to show which scrolls you own or not.',
+        it104_13: 'Visual highlight for scrolls you do not own.',
+        it103_1: 'When scrolling the page, your inventory stays visible.',
+        it103_2: 'Fixed bar for alliance shortcuts and auction heals.',
+        it103_3: 'Shortcuts for package filters, by items or colors.',
+        it103_4: 'Filters are now shown next to the inventory.',
+        it103_5: 'Improved TBG quick actions.',
+        it103_6: 'Improved viewing and space/item compaction.',
+        it103_7: 'Counter-attack button.',
+        it103_8: 'Improved attack list.',
+        it103_9: 'Earned items are now visible on hover.',
+        it103_10: 'Items with rubies are now shown.',
+        it103_11: 'Visual improvement when you lack gold/rubies to buy the item.',
+        it103_12: 'Cancel all button — with 1 click you cancel all items you listed.',
+        it103_13: 'Cancel selected button — you choose which items to cancel.',
+        it103_14: 'Quick offer button — sell item and list it in the alliance market.',
+        it103_15: 'Split button — split stacked item into empty inventory slots.',
+        it103_16: 'Timer indicator for next available quest.',
+        it103_17: 'Indicator of max quests completed.',
+        it103_18: 'Indicator of quests available to accept.',
+        it103_19: 'Grouping of quests of the same type.',
+        it103_20: 'Improved viewing of alliance battles.',
+        it103_21: 'You can now place multiple bids without reloading the page.',
+        it102_1: 'Fixed issue where gold did not update in real time after a purchase or sale.',
+        it102_2: 'Fixed issue where bot status phrases were applied incorrectly.',
+        it102_3: 'Fixed looping in the alliance market when valid items were not found.',
+        it102_4: 'New status phrases for better visual feedback.',
+        it102_5: 'TBG settings menu moved from "misc" to "system".',
+        it101_1: 'Fixed issue when the browser left the tab inactive.',
+        it101_2: 'Fixed issue where the bot resumed on an outdated page after a pause.',
+        it100_1: 'Automatic expedition.',
+        it100_2: 'Automatic Arena and Circus (same server and provinciarum).',
+        it100_3: 'Automatic dungeons (including Advanced Dungeons).',
+        it100_4: 'Automatic events.',
+        it100_5: 'Automatic healing using food from inventory, packages, shop and market.',
+        it100_6: 'Automatic training (specific attribute or lowest cost).',
+        it100_7: 'Automatic quests with filtering rules.',
+        it100_8: 'Automatic smelting with flexible rules.',
+        it100_9: 'Automatic equipment repair.',
+        it100_10: 'Public Market and Guild Market (buy, sell and gold hiding).',
+        it100_11: 'Automatic auction with filtering rules and bidding system.',
+        it100_12: 'Automatic merchant search and purchase.',
+        it100_13: 'Automatic underworld (entry, attacks and suit swap).',
+        it100_14: 'Automatic Guild War.',
+        it100_15: 'Automatic package rotation with flexible rules.',
+        it100_16: 'Automatic item selling to the shop.',
+        it100_17: 'Automatic scroll learning.',
+        it100_18: 'Double click to select, open and consume items.',
+        it100_19: 'Random pause system.',
+        it100_20: 'Visual item highlight by quality.',
+        it100_21: 'Support for Portuguese, English and Spanish.',
+        it100_22: 'License system with 7-day trial period.',
+        it100_23: 'Per-account settings backup.',
+        it100_24: 'Settings import and export.',
+        it100_25: 'Per-module settings reset.',
+        contactLabel: 'Contact us by email or Discord',
+        footerCopy: '© 2026 TBG. All rights reserved. Not affiliated with Gameforge.'
+    },
+    // ══════════════ TRADUÇÕES ES ══════════════
+    es: {
+        docTitle: 'TBG — Novedades | Top Bot Gladiatus',
+        navPlans: 'Planes', navFeatures: 'Funciones', navUpdates: 'Novedades',
+        navPrivacy: 'Privacidad', navCta: 'Descargar TBG',
+        title: 'Novedades de TBG',
+        intro: 'Este documento reúne todos los cambios realizados en TBG.',
+        catAdd: 'Añadido', catMod: 'Modificado', catModP: 'Modificados',
+        catFix: 'Correcciones', catFixed: 'Corregido', catImpr: 'Mejoras',
+        noteOpt: 'Con las mejoras mencionadas, los usuarios no verán nada nuevo: solo fueron optimizaciones en el código.',
+        ver113: 'Versión 1.0.13', ver112: 'Versión 1.0.12', ver111: 'Versión 1.0.11', ver110: 'Versión 1.0.10',
+        ver109: 'Versión 1.0.9', ver108: 'Versión 1.0.8', ver107: 'Versión 1.0.7', ver106: 'Versión 1.0.6',
+        ver105: 'Versión 1.0.5', ver104: 'Versión 1.0.4', ver103: 'Versión 1.0.3', ver102: 'Versión 1.0.2',
+        ver101: 'Versión 1.0.1', ver100: 'Versión 1.0.0',
+        mtForge: 'Forja', mtSystem: 'Sistema', mtHeal: 'Curación', mtAlliance: 'Alianza',
+        mtTBG: 'TBG', mtEvents: 'Eventos', mtAMarket: 'Mercado de la alianza', mtGMarket: 'Mercado general',
+        mtSmelt: 'Fundición', mtPauseSys: 'Sistema de pausa', mtRelogin: 'Sistema de relogin',
+        mtSysMissions: 'Menú Sistema y Misiones', mtAutoSell: 'Venta automática',
+        mtAMControl: 'Panel de control en el mercado de la alianza', mtManualPause: 'Pausa manual',
+        mtTreasure: 'Cámara del Tesoro', mtAllLib: 'Biblioteca de la alianza', mtRotate: 'Rotar paquetes',
+        mtHealModule: 'Módulo de curación', mtPkgRenew: 'Renovación de paquete', mtHandlesAct: 'Activación de perchas',
+        mtTexts: 'Textos y traducciones', mtGoldSave: 'Guardar oro.', mtPkgRenews: 'Renovaciones de paquetes.',
+        mtHandlesAct2: 'Activación de perchas.', mtExtraW: 'Retiro extra.', mtGoldSave2: 'Guardar oro',
+        mtHandles: 'Perchas', mtVersionUpd: 'Actualización de versiones', mtDblClick: 'Doble clic',
+        mtUnderworld: 'Submundo', mtRules: 'Reglas y condiciones', mtAttrInfo: 'Nueva información de atributos',
+        mtItemLevels: 'Niveles máximos de objetos', mtBuyAH: 'Comprar objetos Subasta y Tiendas',
+        mtInventoryGear: 'Engranaje en el inventario', mtUpdateWarn: 'Aviso de actualización',
+        mtMenuEvents: 'Menú y diseño de eventos', mtSoulBot: 'Límite de alma en el bot',
+        mtGoldAMkt: 'Guardar oro en el mercado de la alianza', mtSoulMkt: 'Aviso de Límite de alma en el Mercado Público',
+        mtCustomWin: 'Ventanas personalizadas', mtParch: 'Destacado de pergaminos',
+        mtBagFloat: 'La mochila flota automáticamente al hacer scroll', mtShortcuts: 'Sistema de atajos',
+        mtPkgVisual: 'Mejora visual de los paquetes', mtRepArena: 'Mejora visual en informes — Arena y Circo',
+        mtRepExp: 'Mejora visual en informes — Expedición y Mazmorra', mtMerchants: 'Mejora visual en Mercaderes / Tiendas',
+        mtMarkets: 'Mercado general y Mercado de la alianza', mtPantheon: 'Panteón / Misiones',
+        mtMessages: 'Mensajes', mtAuction: 'Subasta',
+        it113_1: 'Nuevo simulador de forja: ahora eliges el % de cada color que quieres en tus objetos. El simulador muestra cuántos bienes se necesitan para lograrlo.',
+        it113_2: 'Nuevo modo de pausa: ahora podemos definir un horario fijo para que el bot pause. Define una ventana de tiempo y al alcanzarla prevalecerá y pausará el bot.',
+        it113_3: 'Al pasar el mouse sobre bienes de forja, muestra los bienes que ya posees en el Horreum.',
+        it113_4: 'Cambio de diseño: ahora los colores son cuadraditos clicables.',
+        it113_5: '2 pestañas en el simulador de bienes: una por color, otra por %.',
+        it113_6: 'Corregido cuando el juego se cae y vuelve al lobby: no estaba realizando el relogin en la cuenta.',
+        it113_7: 'El flujo del bot fue optimizado para ejecutar primero las acciones esenciales y luego las de menor importancia.',
+        it112_1: 'Añadidos botones para importar y exportar tu configuración a un archivo. Ahora podemos guardar en la nube o localmente',
+        it112_2: 'Ahora tenemos opción de pausar el bot solo en expedición y arena, cuando esté sin curas',
+        it112_3: 'Ahora tenemos un botón para NO vender OBJETOS cuyo pergamino no tengamos aprendido. Antes solo los pergaminos no se vendían.',
+        it112_4: 'Varios módulos tuvieron optimizaciones en el código, lo que hace que TBG ejecute todo más fluido, rápido y consistente',
+        it112_5: 'Diseño mejorado: ahora es compacto y más simple.',
+        it112_6: 'Se corrigieron errores de visualización tras insertar recursos parciales en el ejecutor',
+        it112_7: 'No era detectado en otros idiomas, solo pt-BR.',
+        it112_8: 'El bot no leía los puntos correctamente para ignorar las pausas cuando los puntos se configuraban en las omisiones de pausa.',
+        it111_1: 'Planificador de objetos — Simula tu % de éxito para forjar un objeto. Arma listas para guardar los objetos que planeas forjar.',
+        it111_2: 'Comparador de equipos — Compara tus objetos actuales con futuras forjas. Tus listas guardadas pueden compararse con el equipo actual.',
+        it111_3: 'El maestro y los admins ahora pueden añadir al miembro y asignarle el cargo sin ir al panel de administración de la alianza.',
+        it111_4: 'Filtro por recompensas y apertura automática de los cofres.',
+        it111_5: 'Ahora tu configuración puede guardarse y restaurarse directamente desde la nube.',
+        it111_6: 'Visual cambiado en: Simuladores de bienes de forja y Calidad.',
+        it111_7: 'Ejecutor: Nombre cambiado a "Ejecutor del plan".',
+        it111_8: 'Nuevo ícono de TBG en las extensiones instaladas.',
+        it111_9: 'Traducciones pendientes o erróneas en los idiomas fueron corregidas.',
+        it110_1: 'Se añadió un panel donde el maestro y los admins pueden borrar rápidamente las recetas no utilizadas.',
+        it110_2: 'Se añadió un panel de búsqueda en los registros del mercado: ahora podemos buscar objetos perdidos, comprados por error, etc. Solo usa los filtros disponibles.',
+        it110_3: 'Cuando había objetos apilados el bot no los renovaba.',
+        it110_4: 'Su diseño fue modificado para mejorar la interfaz de la configuración.',
+        it110_5: 'Añadida otra optimización para rotar más rápido los objetos en los paquetes.',
+        it110_6: 'Añadida otra optimización para activar más rápido las perchas.',
+        it110_7: 'El código de TBG fue revisado y se aplicaron mejoras internas generales para mantenimiento y optimizaciones actuales y futuras.',
+        it109_1: 'Nuevo modo de búsqueda para evitar perder objetos al usar el mercado de la alianza.',
+        it109_2: 'Nuevo modo de renovación de objetos: hace la renovación más rápida.',
+        it109_3: 'Nuevo modo de activación de perchas: hace las activaciones más rápidas.',
+        it109_4: 'No era detectado al usar el Traje Hard: devolvía valores erróneos y el clic iba al retiro equivocado.',
+        it108_1: 'Planificador de forjas: Puedes verificar el porcentaje % del objeto que estás programando para forjar.',
+        it108_2: 'Ejecutor de forjas: Tras planificar solo elige qué bienes y colores insertar; el bot moverá los objetos y calidades seleccionados a la forja.',
+        it108_3: 'Recursos del horreum: Al pasar el mouse sobre el bien de forja, se muestra cuánto de cada color de ese tipo ya posees en tu horreum.',
+        it108_4: 'Botón de búsqueda en el mercado general: Con 1 clic buscas los objetos que le faltan a tu forja en el mercado general.',
+        it108_5: 'Botón añadir último objeto: Con 1 clic colocas el mismo objeto que usaste la última vez tras seleccionar prefijo, sufijo y tipo.',
+        it108_6: 'Al comprar objetos de la subasta no buscaba correctamente los objetos cuando tenían condiciones.',
+        it108_7: 'Los widgets Subasta y Fundición aumentaban de tamaño solos.',
+        it108_8: 'Los objetos festivos se devolvían incorrectamente en el mercado de la alianza.',
+        it108_9: 'Evento invasión, modo maximizar xp corregido: el bot iba a otras acciones y no finalizaba los puntos del evento en secuencia.',
+        it108_10: 'Se optimizaron algunos módulos para hacer el proceso de vender objetos, detectar objetos para fundición, etc. mucho más rápido.',
+        it107_1: 'Los objetos en el mercado de la alianza no se eliminaban de los paquetes pendientes.',
+        it107_2: 'El bot tomaba de los paquetes aunque el efecto ya estuviera activo, lo que hacía que las perchas quedaran en la mochila.',
+        it107_3: 'El mensaje de actualización de TBG no se mostraba a los jugadores.',
+        it107_4: 'Al mover los objetos no apilaba objetos iguales.',
+        it107_5: 'Si no se configuraba ningún traje, causaba un loop intentando el cambio antes de entrar al submundo.',
+        it107_6: 'Los filtros y condiciones de todos los módulos que crean reglas fueron expandidos y estandarizados.',
+        it106_1: 'Bloqueo, daño crítico y curación crítica.',
+        it106_2: 'Ahora ves el valor actual y el valor necesario para el máximo.',
+        it106_3: 'En vista general ves los niveles máximos de uso de los objetos.',
+        it106_4: 'Añadidas opciones para vender objetos y/o tomar oro de los paquetes para pujar o comprar en las tiendas.',
+        it106_5: 'Añadidas condiciones para buscar objetos en la subasta, filtros por nombre, nivel, etc.',
+        it106_6: 'Opción de mostrar u ocultar información nativa del juego en las mochilas.',
+        it106_7: 'Añadida información en el libro de donaciones.',
+        it106_8: 'Añadida información de cuánto oro falta para el próximo nivel.',
+        it106_9: 'Añadido selector de descuento para eventos en el costo de mejoras.',
+        it106_10: 'Las perchas a veces no filtraban correctamente para su activación.',
+        it106_11: 'El banco de trabajo automático no usaba bienes de forja blancos.',
+        it106_12: 'En el menú compra y venta, la subasta tuvo un cambio visual para facilitar filtros y búsquedas.',
+        it106_13: 'Estado en el que actuaba el bot durante las pausas programadas.',
+        it106_14: 'El widget de tiendas ahora muestra el tiempo solo de la tienda visitada.',
+        it105_1: 'TBG ahora avisa cuando hay una nueva versión disponible.',
+        it105_2: 'Botón directo para descargar la nueva versión.',
+        it105_3: 'Ahora aparece un mensaje cuando el modo Maximizar XP está activo.',
+        it105_4: 'Los objetos ya no se funden tras desactivar el módulo.',
+        it104_1: 'Todo el menú pasó por una reforma con mejores opciones.',
+        it104_2: 'Corregido loop de curación al comprar comida con Límite de alma en el mercado.',
+        it104_3: 'Corregido el bot intentando usar perchas y aceites con Límite de alma.',
+        it104_4: 'Corregido problema donde los paquetes no se devolvían o quedaban en el inventario.',
+        it104_5: 'Objetos destacados con franja azul.',
+        it104_6: 'Confirmación antes de comprar un objeto con Límite de alma.',
+        it104_7: 'Ventanas de aviso y confirmación que reemplazan las del navegador.',
+        it104_8: 'Siguen el tema elegido por el usuario.',
+        it104_9: 'Separador de eventos: Normal y Especial',
+        it104_10: 'Maximizar xp: ahora el bot hace más xp por rubíes gastados',
+        it104_11: 'Selector y configuraciones individuales por evento',
+        it104_12: 'Añadido modo para mostrar qué pergaminos posees o no.',
+        it104_13: 'Destacado visual para pergaminos que no posees.',
+        it103_1: 'Al hacer scroll en la página, tu inventario sigue mostrándose.',
+        it103_2: 'Barra fija para atajos de la alianza y curas en la subasta.',
+        it103_3: 'Atajos para los filtros de los paquetes, por objetos o colores.',
+        it103_4: 'Los filtros ahora se muestran junto al inventario.',
+        it103_5: 'Acciones rápidas de TBG mejoradas.',
+        it103_6: 'Mejora de visualización y compactación de espacio y objetos.',
+        it103_7: 'Botón de contraataque.',
+        it103_8: 'Lista de ataques mejorada.',
+        it103_9: 'Los objetos ganados ahora son visibles al pasar el mouse.',
+        it103_10: 'Los objetos con rubíes ahora se muestran.',
+        it103_11: 'Mejora visual cuando no posees oro/rubíes para comprar el objeto.',
+        it103_12: 'Botón Cancelar todos — con 1 clic cancelas todos los objetos que ofertaste.',
+        it103_13: 'Botón Cancelar seleccionados — eliges los objetos que deseas cancelar.',
+        it103_14: 'Botón Oferta rápida — vender objeto y dejarlo listado en el mercado de la alianza.',
+        it103_15: 'Botón Dividir — divide el objeto apilado en los espacios vacíos del inventario.',
+        it103_16: 'Indicador de tiempo para la próxima misión disponible.',
+        it103_17: 'Indicador de misiones máximas completadas.',
+        it103_18: 'Indicador de misiones disponibles para aceptar.',
+        it103_19: 'Agrupación de misiones del mismo tipo.',
+        it103_20: 'Mejora en la visualización de batallas de alianza.',
+        it103_21: 'Ahora es posible hacer varias pujas sin recargar la página.',
+        it102_1: 'Corregido problema donde el oro no se actualizaba en tiempo real tras una compra o venta.',
+        it102_2: 'Corregido problema donde las frases de estado del bot se aplicaban incorrectamente.',
+        it102_3: 'Corregido looping en el mercado de la alianza cuando no encontraba objetos válidos.',
+        it102_4: 'Nuevas frases de estado para mejor feedback visual.',
+        it102_5: 'El menú de configuración de TBG pasó de "varios" a "sistema".',
+        it101_1: 'Corregido problema cuando el navegador dejaba la pestaña inactiva.',
+        it101_2: 'Corregido problema donde el bot retomaba en una página desactualizada tras la pausa.',
+        it100_1: 'Expedición automática.',
+        it100_2: 'Arena y Circo automáticos (mismo servidor y provinciarum).',
+        it100_3: 'Mazmorras automáticas (incluyendo Mazmorras Avanzadas).',
+        it100_4: 'Eventos automáticos.',
+        it100_5: 'Curación automática usando comida del inventario, paquetes, tienda y mercado.',
+        it100_6: 'Entrenamiento automático (atributo específico o menor costo).',
+        it100_7: 'Misiones automáticas con reglas de filtrado.',
+        it100_8: 'Fundición automática con reglas flexibles.',
+        it100_9: 'Reparación automática de equipos.',
+        it100_10: 'Mercado Público y Mercado del Gremio (compra, venta y ocultación de oro).',
+        it100_11: 'Subasta automática con reglas de filtrado y sistema de pujas.',
+        it100_12: 'Búsqueda y compra automática de mercaderes.',
+        it100_13: 'Submundo automático (entrada, ataques y cambio de traje).',
+        it100_14: 'Guild War automática.',
+        it100_15: 'Rotación automática de paquetes con reglas flexibles.',
+        it100_16: 'Venta automática de objetos a la tienda.',
+        it100_17: 'Aprendizaje automático de pergaminos.',
+        it100_18: 'Doble clic para seleccionar, abrir y consumir objetos.',
+        it100_19: 'Sistema de pausa aleatoria.',
+        it100_20: 'Destacado visual de objetos por calidad.',
+        it100_21: 'Soporte para los idiomas Portugués, English y Español.',
+        it100_22: 'Sistema de licencias con período de prueba de 7 días.',
+        it100_23: 'Respaldo de configuración por cuenta.',
+        it100_24: 'Importación y exportación de configuración.',
+        it100_25: 'Restablecimiento de configuración por módulo.',
+        contactLabel: 'Contáctanos por email o Discord',
+        footerCopy: '© 2026 TBG. Todos los derechos reservados. No afiliado a Gameforge.'
+    }
+};
+</script>
+<script src="js/site.js"></script>
 </body>
 </html>
