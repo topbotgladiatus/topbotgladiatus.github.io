@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MOCK — Seletor de país (planos)</title>
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family:'Segoe UI',Arial,sans-serif; background:#050a14; color:#eee; }
+.nav { background:#0a1628; padding:14px 20px; border-bottom:1px solid #1a3a5a; }
+.nav-container { max-width:1000px; margin:0 auto; display:flex; align-items:center; gap:10px; }
+.logo-img { width:32px; height:32px; border-radius:6px; background:#3b82f6; display:flex; align-items:center; justify-content:center; font-weight:bold; }
+.logo-text { color:#fff; font-weight:bold; font-size:1.1em; }
+.plans-page { padding:60px 20px; max-width:1000px; margin:0 auto; }
+.section-header { text-align:center; margin-bottom:40px; }
+.section-header h2 { color:#3b82f6; font-size:2em; margin-bottom:10px; }
+.section-header p { color:#8899aa; }
+
+/* ===== MOCK: seletor de país ===== */
+.country-selector {
+    background:#0a1628;
+    border:2px solid #1a3a5a;
+    border-radius:12px;
+    padding:24px;
+    margin-bottom:40px;
+    text-align:center;
+}
+.country-selector .cs-title { color:#60a5fa; font-size:1.05em; font-weight:bold; margin-bottom:6px; }
+.country-selector .cs-sub { color:#8899aa; font-size:0.85em; margin-bottom:18px; }
+.country-flags { display:flex; gap:14px; justify-content:center; flex-wrap:wrap; }
+.flag-btn {
+    display:flex; flex-direction:column; align-items:center; gap:8px;
+    background:#152338; border:2px solid #1a3a5a; border-radius:10px;
+    padding:16px 22px; cursor:pointer; min-width:150px;
+    transition:border-color .2s, transform .2s, background .2s;
+    color:#ccc; font-size:0.9em;
+}
+.flag-btn:hover { border-color:#3b82f6; transform:translateY(-2px); background:#1a2d4a; }
+.flag-btn .flag { height:44px; display:flex; align-items:center; justify-content:center; }
+.flag-btn .flag img { height:40px; width:auto; border-radius:4px; box-shadow:0 2px 6px rgba(0,0,0,.4); }
+.flag-btn .flag .globe { font-size:3em; line-height:1; }
+.flag-btn .flag-price { color:#8899aa; font-size:0.85em; font-weight:bold; }
+.flag-btn.active-br { border-color:#3b82f6; background:#152338; }
+.flag-btn.active-intl { border-color:#22c55e; }
+.flag-note { margin-top:14px; color:#667; font-size:0.78em; }
+
+/* ===== contexto: cards BR (esmaecidos p/ mock) ===== */
+.plans-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:20px; opacity:.45; pointer-events:none; }
+.plan-card { background:#0a1628; border-radius:12px; padding:26px 20px; text-align:center; border:1px solid #1a3a5a; }
+.plan-card h3 { color:#3b82f6; margin-bottom:10px; }
+.plan-price { font-size:1.8em; font-weight:bold; color:#fff; }
+.plan-per { color:#8899aa; font-size:0.85em; margin:6px 0 16px; }
+.btn { display:inline-block; background:#3b82f6; color:#fff; padding:10px 24px; border-radius:6px; font-weight:bold; border:none; }
+.mock-tag { position:fixed; top:10px; right:14px; background:#b8860b; color:#000; font-size:0.75em; font-weight:bold; padding:4px 10px; border-radius:6px; z-index:99; }
+</style>
+</head>
+<body>
+<div class="mock-tag">MOCK — não é o site real</div>
+
+<nav class="nav"><div class="nav-container">
+    <div class="logo-img">T</div><span class="logo-text">Top Bot Gladiatus</span>
+</div></nav>
+
+<section class="plans-page">
+    <div class="section-header">
+        <h2>Planos de Licença</h2>
+        <p>Escolha o plano ideal para você — teste grátis por 7 dias</p>
+    </div>
+
+    <!-- ===== INÍCIO DO MOCK ===== -->
+    <div class="country-selector">
+        <div class="cs-title">💳 Escolha a forma de pagamento</div>
+        <div class="cs-sub">Select payment method / Selecciona forma de pago</div>
+        <div class="country-flags">
+            <button class="flag-btn active-br">
+                <span class="flag"><img src="https://flagcdn.com/w80/br.png" alt="Brasil"></span>
+                <span class="flag-price">R$ — Mercado Pago</span>
+            </button>
+            <button class="flag-btn">
+                <span class="flag"><span class="globe">🌍</span></span>
+                <span class="flag-price">US$ — Stripe</span>
+            </button>
+        </div>
+    </div>
+    <!-- ===== FIM DO MOCK ===== -->
+
+    <div class="plans-grid">
+        <div class="plan-card"><h3>1 Mês</h3><div class="plan-price">R$ 15</div><div class="plan-per">R$ 0,50/dia</div><button class="btn">Comprar</button></div>
+        <div class="plan-card"><h3>3 Meses</h3><div class="plan-price">R$ 40</div><div class="plan-per">R$ 0,44/dia</div><button class="btn">Comprar</button></div>
+        <div class="plan-card"><h3>6 Meses</h3><div class="plan-price">R$ 75</div><div class="plan-per">R$ 0,42/dia</div><button class="btn">Comprar</button></div>
+        <div class="plan-card"><h3>1 Ano</h3><div class="plan-price">R$ 140</div><div class="plan-per">R$ 0,38/dia</div><button class="btn">Comprar</button></div>
+    </div>
+</section>
+</body>
+</html>

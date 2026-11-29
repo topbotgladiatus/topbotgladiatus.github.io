@@ -101,7 +101,7 @@ a { text-decoration: none; color: inherit; }
 .footer-contact a { color: #3b82f6; font-size: 0.9em; }
 .footer-contact-links { display: flex; align-items: center; justify-content: center; gap: 14px; }
 .footer-contact a.discord-icon { display: inline-flex; align-items: center; }
-.footer-contact a.discord-icon svg { width: 18px; height: 18px; }
+.footer-contact a.discord-icon svg { width: 24px; height: 24px; }
 .footer-contact a.discord-icon:hover { color: #5865f2; }
 
 /* ─── Language flags (nav) — mesmo padrao do popup de boas-vindas da extensao ─── */
