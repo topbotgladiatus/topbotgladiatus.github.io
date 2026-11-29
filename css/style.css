@@ -99,6 +99,10 @@ a { text-decoration: none; color: inherit; }
 .footer-links a:hover { color: #3b82f6; }
 .footer-contact-label { color: #60a5fa; font-size: 0.85em; margin-bottom: 4px; }
 .footer-contact a { color: #3b82f6; font-size: 0.9em; }
+.footer-contact-links { display: flex; align-items: center; justify-content: center; gap: 14px; }
+.footer-contact a.discord-icon { display: inline-flex; align-items: center; }
+.footer-contact a.discord-icon svg { width: 18px; height: 18px; }
+.footer-contact a.discord-icon:hover { color: #5865f2; }
 .footer-copy { text-align: center; color: #556677; font-size: 0.8em; margin-top: 24px; padding-top: 20px; border-top: 1px solid #152338; }
 
 /* ─── Responsive ─── */
