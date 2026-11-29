@@ -39,6 +39,11 @@
         for (var i = 0; i < nodes.length; i++) {
             nodes[i].textContent = t(nodes[i].getAttribute('data-i18n'));
         }
+        // data-i18n-html: para textos que contem markup (<strong>, <em> etc.)
+        var htmlNodes = document.querySelectorAll('[data-i18n-html]');
+        for (var j = 0; j < htmlNodes.length; j++) {
+            htmlNodes[j].innerHTML = t(htmlNodes[j].getAttribute('data-i18n-html'));
+        }
         if (t('docTitle') !== 'docTitle') document.title = t('docTitle');
     }
 
