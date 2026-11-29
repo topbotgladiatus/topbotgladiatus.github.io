@@ -55,6 +55,18 @@
 .multi-select-wrap { margin: 16px 0; }
 .multi-select-wrap select { width: 100%; padding: 12px; border-radius: 6px; border: 1px solid #222; background: #050a14; color: #eee; font-size: 0.95em; cursor: pointer; }
 .multi-select-wrap select:focus { border-color: #3b82f6; outline: none; }
+.country-selector { background: #0a1628; border: 2px solid #1a3a5a; border-radius: 12px; padding: 24px; margin-bottom: 40px; text-align: center; }
+.country-selector .cs-title { color: #60a5fa; font-size: 1.05em; font-weight: bold; margin-bottom: 6px; }
+.country-selector .cs-sub { color: #8899aa; font-size: 0.85em; margin-bottom: 18px; }
+.country-flags { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+a.flag-btn, .flag-btn { display: flex; flex-direction: column; align-items: center; gap: 8px; background: #152338; border: 2px solid #1a3a5a; border-radius: 10px; padding: 16px 22px; cursor: pointer; min-width: 150px; text-decoration: none; transition: border-color .2s, transform .2s, background .2s; }
+a.flag-btn:hover, .flag-btn:hover { border-color: #3b82f6; transform: translateY(-2px); background: #1a2d4a; }
+.flag-btn.active { border-color: #3b82f6; background: #152338; cursor: default; }
+.flag-btn .flag { height: 44px; display: flex; align-items: center; justify-content: center; }
+.flag-btn .flag img { height: 40px; width: auto; border-radius: 4px; box-shadow: 0 2px 6px rgba(0,0,0,.4); }
+.flag-btn .flag .globe { font-size: 2.6em; line-height: 1; }
+.flag-btn .flag-price { color: #8899aa; font-size: 0.85em; font-weight: bold; }
+.flag-btn.active .flag-price { color: #60a5fa; }
 </style>
 </head>
 <body>
@@ -78,6 +90,20 @@
     <div class="section-header">
         <h2>Planos de Licença</h2>
         <p>Escolha o plano ideal para você — teste grátis por 7 dias</p>
+    </div>
+    <div class="country-selector">
+        <div class="cs-title">💳 Escolha a forma de pagamento</div>
+        <div class="cs-sub">Select payment method / Selecciona forma de pago</div>
+        <div class="country-flags">
+            <span class="flag-btn active">
+                <span class="flag"><img src="https://flagcdn.com/w80/br.png" alt="Brasil"></span>
+                <span class="flag-price">R$ — Mercado Pago</span>
+            </span>
+            <a class="flag-btn" href="planos-intl.html">
+                <span class="flag"><span class="globe">🌍</span></span>
+                <span class="flag-price">US$ — Stripe</span>
+            </a>
+        </div>
     </div>
     <div class="plans-page-grid">
         <div class="plan-card">
@@ -116,54 +142,6 @@
             <tr><td>1 conta</td><td>R$ 15</td><td>R$ 40</td><td>R$ 75</td><td>R$ 140</td></tr>
             <tr><td>2 contas</td><td>R$ 25</td><td>R$ 70</td><td>R$ 130</td><td>R$ 240</td></tr>
             <tr><td>3 contas</td><td>R$ 35</td><td>R$ 95</td><td>R$ 180</td><td>R$ 330</td></tr>
-        </table>
-        <div class="multi-contact">
-            <p>Para contratar para 4 ou mais contas, entre em contato:</p>
-            <a href="mailto:topbotgladiatus@gmail.com">topbotgladiatus@gmail.com</a>
-        </div>
-    </div>
-
-    <div class="section-header" style="margin-top:70px;">
-        <h2>Internacional — USD</h2>
-        <p>Fora do Brasil? Pague em dólar com cartão internacional</p>
-    </div>
-    <div class="plans-page-grid">
-        <div class="plan-card">
-            <h3>1 Mês</h3>
-            <div class="plan-price">US$ 4</div>
-            <div class="plan-per">US$ 0.13/dia</div>
-            <button class="btn btn-primary" style="width:100%;margin-top:16px;" onclick="openCheckout('1month','usd')">Comprar</button>
-        </div>
-        <div class="plan-card featured">
-            <div class="plan-badge">Mais popular</div>
-            <h3>3 Meses</h3>
-            <div class="plan-price">US$ 10</div>
-            <div class="plan-per">US$ 0.11/dia</div>
-            <button class="btn btn-primary" style="width:100%;margin-top:16px;" onclick="openCheckout('3months','usd')">Comprar</button>
-        </div>
-        <div class="plan-card">
-            <h3>6 Meses</h3>
-            <div class="plan-price">US$ 18</div>
-            <div class="plan-per">US$ 0.10/dia</div>
-            <button class="btn btn-primary" style="width:100%;margin-top:16px;" onclick="openCheckout('6months','usd')">Comprar</button>
-        </div>
-        <div class="plan-card">
-            <h3>1 Ano</h3>
-            <div class="plan-price">US$ 32</div>
-            <div class="plan-per">US$ 0.09/dia</div>
-            <button class="btn btn-primary" style="width:100%;margin-top:16px;" onclick="openCheckout('1year','usd')">Comprar</button>
-        </div>
-    </div>
-
-    <div class="multi-section">
-        <h2>Mais de uma conta? (Internacional)</h2>
-        <p class="multi-sub">Descontos exclusivos — pagamento em USD via Stripe</p>
-        <button class="multi-cta" onclick="openMultiCheckout('usd')">Monte Seu Plano</button>
-        <table class="multi-table">
-            <tr><th></th><th>1 Mês</th><th>3 Meses</th><th>6 Meses</th><th>1 Ano</th></tr>
-            <tr><td>1 conta</td><td>US$ 4</td><td>US$ 10</td><td>US$ 18</td><td>US$ 32</td></tr>
-            <tr><td>2 contas</td><td>US$ 7</td><td>US$ 17</td><td>US$ 30</td><td>US$ 55</td></tr>
-            <tr><td>3 contas</td><td>US$ 9</td><td>US$ 22</td><td>US$ 40</td><td>US$ 75</td></tr>
         </table>
         <div class="multi-contact">
             <p>Para contratar para 4 ou mais contas, entre em contato:</p>
@@ -235,9 +213,7 @@
 const API_HOST = 'https://tbg-m3q-server.onrender.com';
 const PLAN_LABELS = { '1month': '1 Mês', '3months': '3 Meses', '6months': '6 Meses', '1year': '1 Ano' };
 const PLAN_PRICES = { '1month': 'R$ 15', '3months': 'R$ 40', '6months': 'R$ 75', '1year': 'R$ 140' };
-const PLAN_PRICES_USD = { '1month': 'US$ 4', '3months': 'US$ 10', '6months': 'US$ 18', '1year': 'US$ 32' };
 let selectedPlan = '';
-let selectedProvider = 'brl';
 
 const MULTI_PRICES = {
     '1month_1': { label: '1 Mês', price: 'R$ 15', count: 1 },
@@ -254,51 +230,24 @@ const MULTI_PRICES = {
     '1year_3': { label: '1 Ano - 3 contas', price: 'R$ 330', count: 3 }
 };
 
-const MULTI_PRICES_USD = {
-    '1month_1': { label: '1 Mês', price: 'US$ 4', count: 1 },
-    '3months_1': { label: '3 Meses', price: 'US$ 10', count: 1 },
-    '6months_1': { label: '6 Meses', price: 'US$ 18', count: 1 },
-    '1year_1': { label: '1 Ano', price: 'US$ 32', count: 1 },
-    '1month_2': { label: '1 Mês - 2 contas', price: 'US$ 7', count: 2 },
-    '1month_3': { label: '1 Mês - 3 contas', price: 'US$ 9', count: 3 },
-    '3months_2': { label: '3 Meses - 2 contas', price: 'US$ 17', count: 2 },
-    '3months_3': { label: '3 Meses - 3 contas', price: 'US$ 22', count: 3 },
-    '6months_2': { label: '6 Meses - 2 contas', price: 'US$ 30', count: 2 },
-    '6months_3': { label: '6 Meses - 3 contas', price: 'US$ 40', count: 3 },
-    '1year_2': { label: '1 Ano - 2 contas', price: 'US$ 55', count: 2 },
-    '1year_3': { label: '1 Ano - 3 contas', price: 'US$ 75', count: 3 }
-};
-
 const TAB_PLANS = {
     1: [{ value: '1month_1', label: '1 Mês - R$ 15' },{ value: '3months_1', label: '3 Meses - R$ 40' },{ value: '6months_1', label: '6 Meses - R$ 75' },{ value: '1year_1', label: '1 Ano - R$ 140' }],
     2: [{ value: '1month_2', label: '1 Mês - R$ 25' },{ value: '3months_2', label: '3 Meses - R$ 70' },{ value: '6months_2', label: '6 Meses - R$ 130' },{ value: '1year_2', label: '1 Ano - R$ 240' }],
     3: [{ value: '1month_3', label: '1 Mês - R$ 35' },{ value: '3months_3', label: '3 Meses - R$ 95' },{ value: '6months_3', label: '6 Meses - R$ 180' },{ value: '1year_3', label: '1 Ano - R$ 330' }]
 };
 
-const TAB_PLANS_USD = {
-    1: [{ value: '1month_1', label: '1 Mês - US$ 4' },{ value: '3months_1', label: '3 Meses - US$ 10' },{ value: '6months_1', label: '6 Meses - US$ 18' },{ value: '1year_1', label: '1 Ano - US$ 32' }],
-    2: [{ value: '1month_2', label: '1 Mês - US$ 7' },{ value: '3months_2', label: '3 Meses - US$ 17' },{ value: '6months_2', label: '6 Meses - US$ 30' },{ value: '1year_2', label: '1 Ano - US$ 55' }],
-    3: [{ value: '1month_3', label: '1 Mês - US$ 9' },{ value: '3months_3', label: '3 Meses - US$ 22' },{ value: '6months_3', label: '6 Meses - US$ 40' },{ value: '1year_3', label: '1 Ano - US$ 75' }]
-};
-
 let currentTab = 1;
-let multiProvider = 'brl';
-
-function _multiPrices() { return multiProvider === 'usd' ? MULTI_PRICES_USD : MULTI_PRICES; }
-function _tabPlans() { return multiProvider === 'usd' ? TAB_PLANS_USD : TAB_PLANS; }
 
 function switchTab(tab) {
     currentTab = tab;
     document.querySelectorAll('.multi-tab').forEach((el, i) => el.classList.toggle('active', i + 1 === tab));
     const select = document.getElementById('multiPlanSelect');
     select.innerHTML = '';
-    _tabPlans()[tab].forEach(p => { const opt = document.createElement('option'); opt.value = p.value; opt.textContent = p.label; select.appendChild(opt); });
+    TAB_PLANS[tab].forEach(p => { const opt = document.createElement('option'); opt.value = p.value; opt.textContent = p.label; select.appendChild(opt); });
     updateMultiPrice();
 }
 
-function openMultiCheckout(provider) {
-    multiProvider = provider || 'brl';
-    switchTab(1);
+function openMultiCheckout() {
     document.getElementById('multiModalOverlay').classList.add('active');
     updateMultiPrice();
 }
@@ -309,9 +258,8 @@ function closeMultiModal() {
 
 function updateMultiPrice() {
     const select = document.getElementById('multiPlanSelect');
-    const info = _multiPrices()[select.value];
-    const descSuffix = multiProvider === 'usd' ? ' — USD (Stripe)' : '';
-    document.getElementById('multiPriceDisplay').innerHTML = '<div class="amount">' + info.price + '</div><div class="desc">' + info.label + descSuffix + '</div>';
+    const info = MULTI_PRICES[select.value];
+    document.getElementById('multiPriceDisplay').innerHTML = '<div class="amount">' + info.price + '</div><div class="desc">' + info.label + '</div>';
     let html = '<label>Profile Codes *</label>';
     for (let i = 0; i < info.count; i++) {
         html += '<div class="profile-field-row"><label>Conta ' + (i + 1) + '</label><input type="text" placeholder="Ex: a1b2c3d4e5f6a7b8" maxlength="20"></div>';
@@ -334,7 +282,7 @@ async function submitMultiCheckout() {
     const originalHtml = modal.innerHTML;
     modal.innerHTML = '<div class="loading">Redirecionando para o pagamento seguro...<br><br>Aguarde alguns segundos.</div>';
     try {
-        const resp = await fetch(API_HOST + '/api/m3q/checkout-multi', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ plan, profileCodes, email, provider: multiProvider === 'usd' ? 'stripe' : 'mp' }) });
+        const resp = await fetch(API_HOST + '/api/m3q/checkout-multi', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ plan, profileCodes, email }) });
         const data = await resp.json();
         if (!data.valid) { modal.innerHTML = originalHtml; btn.disabled = false; btn.textContent = 'Pagar'; alert(data.error || 'Erro'); return; }
         if (data.checkoutUrl) window.location.href = data.checkoutUrl;
@@ -343,13 +291,11 @@ async function submitMultiCheckout() {
 
 document.getElementById('multiModalOverlay').addEventListener('click', function(e) { if (e.target === this) closeMultiModal(); });
 
-function openCheckout(plan, provider) {
+function openCheckout(plan) {
     selectedPlan = plan;
-    selectedProvider = provider || 'brl';
-    const priceMap = selectedProvider === 'usd' ? PLAN_PRICES_USD : PLAN_PRICES;
     document.getElementById('modalContent').innerHTML = `
         <h2>Comprar Licença</h2>
-        <div class="plan-name">${PLAN_LABELS[plan]} - ${priceMap[plan]}</div>
+        <div class="plan-name">${PLAN_LABELS[plan]} - ${PLAN_PRICES[plan]}</div>
         <div class="info-box">
             <strong>Como obter seu Profile Code:</strong><br>
             1. Abra o TBG no Gladiatus<br>
@@ -382,7 +328,7 @@ async function submitCheckout() {
     const modal = document.getElementById('modalContent');
     modal.innerHTML = '<div class="loading">Redirecionando para o pagamento seguro...<br><br>Aguarde alguns segundos.</div>';
     try {
-        const resp = await fetch(API_HOST + '/api/m3q/checkout', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ plan: selectedPlan, profileCode, email, provider: selectedProvider === 'usd' ? 'stripe' : 'mp' }) });
+        const resp = await fetch(API_HOST + '/api/m3q/checkout', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ plan: selectedPlan, profileCode, email }) });
         const data = await resp.json();
         if (!data.valid) { modal.innerHTML = '<h2>Erro</h2><div class="error-msg">' + (data.error || 'Erro') + '</div><div class="btn-row"><button class="btn-modal btn-secondary" onclick="closeModal()">Fechar</button></div>'; return; }
         if (data.checkoutUrl) window.location.href = data.checkoutUrl;
