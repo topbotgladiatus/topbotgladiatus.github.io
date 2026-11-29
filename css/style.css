@@ -103,6 +103,13 @@ a { text-decoration: none; color: inherit; }
 .footer-contact a.discord-icon { display: inline-flex; align-items: center; }
 .footer-contact a.discord-icon svg { width: 18px; height: 18px; }
 .footer-contact a.discord-icon:hover { color: #5865f2; }
+
+/* ─── Language flags (nav) ─── */
+.nav-lang { display: flex; align-items: center; gap: 6px; margin-right: 10px; }
+.nav-lang a { display: inline-flex; border-radius: 4px; overflow: hidden; opacity: 0.6; transition: opacity 0.2s, box-shadow 0.2s; }
+.nav-lang a img { height: 20px; width: auto; display: block; }
+.nav-lang a:hover { opacity: 1; }
+.nav-lang a.active { opacity: 1; box-shadow: 0 0 0 2px #3b82f6; }
 .footer-copy { text-align: center; color: #556677; font-size: 0.8em; margin-top: 24px; padding-top: 20px; border-top: 1px solid #152338; }
 
 /* ─── Responsive ─── */
