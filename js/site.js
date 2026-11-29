@@ -45,19 +45,21 @@
     function renderLangFlags() {
         var hosts = document.querySelectorAll('[data-lang-flags]');
         if (!hosts.length) return;
+        // Mesmo padrao do popup de boas-vindas: mostra so os idiomas que NAO sao o atual.
+        // Tooltip no idioma alvo (auto-explicativo) + codigo do idioma embaixo da bandeira.
         var flags = [
-            { l: 'pt', code: 'br', label: 'Português' },
-            { l: 'en', code: 'us', label: 'English' },
-            { l: 'es', code: 'es', label: 'Español' }
-        ];
+            { l: 'pt', code: 'br', label: 'Português', tip: 'Clique para mudar para Português', short: 'PT' },
+            { l: 'en', code: 'us', label: 'English', tip: 'Click to change to English', short: 'EN' },
+            { l: 'es', code: 'es', label: 'Español', tip: 'Clic para cambiar a Español', short: 'ES' }
+        ].filter(function (f) { return f.l !== LANG; });
         var path = window.location.pathname;
         for (var h = 0; h < hosts.length; h++) {
             var html = '';
             for (var i = 0; i < flags.length; i++) {
                 var f = flags[i];
-                html += '<a href="' + path + '?lang=' + f.l + '" title="' + f.label + '"' +
-                    (f.l === LANG ? ' class="active"' : '') + ' aria-label="' + f.label + '">' +
-                    '<img src="https://flagcdn.com/w80/' + f.code + '.png" alt="' + f.label + '"></a>';
+                html += '<a href="' + path + '?lang=' + f.l + '" title="' + f.tip + '" aria-label="' + f.label + '">' +
+                    '<img src="https://flagcdn.com/w80/' + f.code + '.png" alt="' + f.label + '">' +
+                    '<span>' + f.short + '</span></a>';
             }
             hosts[h].innerHTML = html;
         }
