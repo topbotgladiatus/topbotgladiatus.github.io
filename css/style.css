@@ -103,6 +103,8 @@ a { text-decoration: none; color: inherit; }
 .footer-contact a.discord-icon { display: inline-flex; align-items: center; }
 .footer-contact a.discord-icon svg { width: 24px; height: 24px; }
 .footer-contact a.discord-icon:hover { color: #5865f2; }
+.footer-yt { display: inline-flex; align-items: center; gap: 6px; margin: 8px 0 10px; font-size: 0.85em; }
+.footer-yt svg { color: #ff0000; flex-shrink: 0; }
 
 /* ─── Language flags (nav) — mesmo padrao do popup de boas-vindas da extensao ─── */
 .nav-lang { display: flex; align-items: center; gap: 6px; margin-right: 10px; }
