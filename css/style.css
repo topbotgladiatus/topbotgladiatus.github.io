@@ -103,7 +103,7 @@ a { text-decoration: none; color: inherit; }
 .footer-yt:hover { color: #ff4040; }
 .footer-yt:hover svg { color: #ff6b6b; }
 .footer-contact-label { display: inline-flex; align-items: center; gap: 8px; color: #60a5fa; font-size: 0.85em; margin-bottom: 4px; }
-.footer-discord { display: inline-flex; align-items: center; gap: 4px; font-weight: 600; color: #8899aa; }
+.footer-discord { display: inline-flex; align-items: center; gap: 8px; font-size: 0.9em; font-weight: 600; color: #8899aa; }
 .footer-discord svg { width: 16px; height: 16px; color: #5865f2; flex-shrink: 0; }
 .footer-discord:hover { color: #5865f2; }
 .footer-discord:hover svg { color: #7289da; }
