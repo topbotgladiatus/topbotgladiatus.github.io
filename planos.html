@@ -102,10 +102,6 @@ a.flag-btn:hover, .flag-btn:hover { border-color: #3b82f6; transform: translateY
         <p class="multi-sub" id="mSub"></p>
         <button class="multi-cta" onclick="openMultiCheckout()" id="mCta"></button>
         <table class="multi-table" id="multiTable"></table>
-        <div class="multi-contact">
-            <p id="mContact"></p>
-            <a href="mailto:topbotgladiatus@gmail.com">topbotgladiatus@gmail.com</a>
-        </div>
     </div>
 </section>
 
@@ -172,7 +168,7 @@ const I18N = {
         mTitle: 'Possui mais de uma conta?',
         mSub: 'Temos o plano perfeito para você com descontos exclusivos',
         mCta: 'Monte Seu Plano',
-        mContact: 'Para contratar para 4 ou mais contas, entre em contato:',
+        mContact: '',
         plan1: '1 Mês', plan3: '3 Meses', plan6: '6 Meses', plan1y: '1 Ano',
         acct1: '1 conta', acct2: '2 contas', acct3: '3 contas',
         acctWord1: 'conta', acctWord2: 'contas', acctWord3: 'contas',
@@ -220,7 +216,7 @@ const I18N = {
         mTitle: 'More than one account?',
         mSub: 'We have the perfect plan for you with exclusive discounts',
         mCta: 'Build Your Plan',
-        mContact: 'To purchase for 4 or more accounts, contact us:',
+        mContact: '',
         plan1: '1 Month', plan3: '3 Months', plan6: '6 Months', plan1y: '1 Year',
         acct1: '1 account', acct2: '2 accounts', acct3: '3 accounts',
         acctWord1: 'account', acctWord2: 'accounts', acctWord3: 'accounts',
@@ -268,7 +264,7 @@ const I18N = {
         mTitle: '¿Más de una cuenta?',
         mSub: 'Tenemos el plan perfecto para ti con descuentos exclusivos',
         mCta: 'Arma Tu Plan',
-        mContact: 'Para contratar 4 o más cuentas, contáctanos:',
+        mContact: '',
         plan1: '1 Mes', plan3: '3 Meses', plan6: '6 Meses', plan1y: '1 Año',
         acct1: '1 cuenta', acct2: '2 cuentas', acct3: '3 cuentas',
         acctWord1: 'cuenta', acctWord2: 'cuentas', acctWord3: 'cuentas',
@@ -342,7 +338,6 @@ function renderStatic() {
     document.getElementById('mTitle').textContent = t('mTitle');
     document.getElementById('mSub').textContent = t('mSub');
     document.getElementById('mCta').textContent = t('mCta');
-    document.getElementById('mContact').textContent = t('mContact');
 
     // Nav/footer traduzidos (mesmo padrao data-i18n do site.js)
     document.querySelectorAll('[data-t]').forEach(el => {
